@@ -1,0 +1,63 @@
+{
+  "domain": "vg-altenglan.de",
+  "recorded_at": "2026-09-22T09:58:16+00:00",
+  "invariant": {
+    "provider": "unknown",
+    "basis": "The only MX host in.hes.trendmicro.eu is NXDOMAIN, so no host takes mail for the domain; no DKIM CNAME, autodiscover, or SPF include names a cloud provider",
+    "detected": true
+  },
+  "dns": {
+    "vg-altenglan.de|MX": [
+      "10 in.hes.trendmicro.eu"
+    ],
+    "in.hes.trendmicro.eu|A": [],
+    "vg-altenglan.de|TXT": [],
+    "google._domainkey.vg-altenglan.de|TXT": [],
+    "google2048._domainkey.vg-altenglan.de|CNAME": [],
+    "selector1._domainkey.vg-altenglan.de|CNAME": [],
+    "google._domainkey.vg-altenglan.de|CNAME": [],
+    "autodiscover.vg-altenglan.de|CNAME": [],
+    "selector2._domainkey.vg-altenglan.de|CNAME": [],
+    "_autodiscover._tcp.vg-altenglan.de|SRV": []
+  },
+  "http": {
+    "tenant": {
+      "status": 400,
+      "json": {
+        "error": "invalid_tenant",
+        "error_description": "AADSTS90002: Tenant 'vg-altenglan.de' not found. Check to make sure you have the correct tenant ID and are signing into the correct cloud. Check with your subscription administrator, this may happen if there are no active subscriptions for the tenant. Trace ID: c1b01f64-149f-4ea4-a229-37bba4e62b00 Correlation ID: da17ed09-1d99-42f5-9340-95dc3c3e5e1f Timestamp: 2026-09-22 09:58:16Z",
+        "error_codes": [
+          90002
+        ],
+        "timestamp": "2026-09-22 09:58:16Z",
+        "trace_id": "c1b01f64-149f-4ea4-a229-37bba4e62b00",
+        "correlation_id": "da17ed09-1d99-42f5-9340-95dc3c3e5e1f",
+        "error_uri": "https://login.microsoftonline.com/error?code=90002"
+      }
+    }
+  },
+  "expected": {
+    "domain": "vg-altenglan.de",
+    "provider": "unknown",
+    "hq_country": null,
+    "score": 0.0,
+    "rule": "mx_unresolved",
+    "possible_providers": [],
+    "evidence": [],
+    "mx_records": [
+      {
+        "preference": 10,
+        "host": "in.hes.trendmicro.eu"
+      }
+    ],
+    "null_mx": false,
+    "mx_networks": [],
+    "mx_owner_countries": [],
+    "spf_record": "",
+    "failed_lookups": [],
+    "extended": true,
+    "tenant_id": null,
+    "tenant_region": null,
+    "failed_checks": []
+  }
+}

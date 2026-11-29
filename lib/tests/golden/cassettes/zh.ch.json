@@ -1,0 +1,254 @@
+{
+  "domain": "zh.ch",
+  "recorded_at": "2026-09-20T18:26:02+00:00",
+  "invariant": {
+    "provider": "ms365",
+    "basis": "the MX hosts are the abxsec.com gateway (Abraxas Informatik AG, country CH); the autodiscover CNAME points to autodiscover.outlook.com, and the nested SPF include spf-basics.zh.ch itself includes spf.protection.outlook.com, so the mailboxes are in Exchange Online",
+    "detected": true
+  },
+  "dns": {
+    "zh.ch|MX": [
+      "10 smtazh01.abxsec.com",
+      "120 smtagb02.abxsec.com",
+      "20 smtasg01.abxsec.com",
+      "110 smtazh02.abxsec.com"
+    ],
+    "autodiscover.zh.ch|CNAME": [
+      "autodiscover.outlook.com"
+    ],
+    "smtazh02.abxsec.com|A": [
+      "193.246.95.121"
+    ],
+    "smtagb02.abxsec.com|A": [
+      "193.246.95.101"
+    ],
+    "google._domainkey.zh.ch|CNAME": [],
+    "google._domainkey.zh.ch|TXT": [],
+    "selector1._domainkey.zh.ch|CNAME": [],
+    "selector2._domainkey.zh.ch|CNAME": [],
+    "smtasg01.abxsec.com|A": [
+      "193.246.95.121"
+    ],
+    "smtazh01.abxsec.com|A": [
+      "193.246.95.101"
+    ],
+    "google2048._domainkey.zh.ch|CNAME": [],
+    "_autodiscover._tcp.zh.ch|SRV": [],
+    "101.95.246.193.origin.asn.cymru.com|TXT": [
+      "9108 | 193.246.64.0/19 | CH | ripencc | 1997-05-28"
+    ],
+    "121.95.246.193.origin.asn.cymru.com|TXT": [
+      "9108 | 193.246.64.0/19 | CH | ripencc | 1997-05-28"
+    ],
+    "AS9108.asn.cymru.com|TXT": [
+      "9108 | CH | ripencc | 1998-12-18 | ABXnet - Abraxas Informatik AG, CH"
+    ],
+    "zh.ch|TXT": [
+      "_zaweu3nhipsqp35rj91pb6wlokp1kre",
+      "_yo2xy321qazkuxnlmfiqqi9xtkhvmmf",
+      "sf04h8ngjx536yftq5kcvjwv5x1mqlbb",
+      "2036D050-FDC1-4A1F-9BC5-444722E022B8",
+      "sy9plwld9fqsvkq8fgm4mh9bzf1w0wrh",
+      "v=spf1 include:spf-basics.zh.ch include:spf-other.zh.ch include:_spf.atlassian.net a:mail.bbw.ch include:spf.mailxpert.ch include:spf-a.opntxtdns.com ip4:185.136.64.128/27 ip4:185.136.65.128/27 ip4:46.140.51.3 ip4:116.203.152.131 ip4:159.144.38.58 ip4:159.144.36.100 ip4:159.144.36.101 ip4:159.144.36.112 ip4:159.144.36.113 -all",
+      "mx-bf78e219b39abba6",
+      "4BF66A46-BD4A-4BF4-B411-697EC77089C2",
+      "818623EA-E381-4C6B-B2C1-5561640B129A",
+      "FC4A2336-95D5-49D7-A3FE-AA7AA67F69E8",
+      "0fad6823-e63e-48e7-8399-a3e399708014",
+      "jz80z2l7ph81fcc2l5gsfvbh4t1m73yz",
+      "F45F386D-2E4B-4FB0-AFFA-BFEC1492A367",
+      "6c6dps66s6npqhfoal4pco65p9",
+      "_osrtqtt14gznfzv6zbubajloq0t73dq",
+      "adobe-idp-site-verification=6a59b5c1ae645c7db224954306ab79a3ce3a6dba40ca8560e90116239be6950a",
+      "RV = QuoVadis=58cdd0dd-2861-4ec1-82d1-35a07f40f269",
+      "MS=ms62518856",
+      "teamviewer-sso-verification=67b24888a10d46cc8baa8fe959dcffc3",
+      "wsl8y2yx6xznk1kx5nmwf3k9vp9rzn07",
+      "_zjstg1z0r2hg5phhch08wfgadu7a04v",
+      "_ybdh8xvjju3eya70e3agrz1x7sqqhw7",
+      "atlassian-domain-verification=465Eei66hEZEKWR7tob/ETaePIu717WmBnVZGt7v0INO4FeEvILhAJleo8JBOPyG",
+      "_vqscmr06rypv295bz3gr8syk50dm6hl",
+      "3stbzxv5f5qvx397t8w6b18b4nxz97fs",
+      "_ydwvtuth65fhpxjdq115wqya5e14jp3",
+      "google-gws-recovery-domain-verification=74806727",
+      "_q6vsimb3650jhfynfra03ify5obboda",
+      "_ys7sixijw8ts6ou3mg0csqvbqwv277d",
+      "48hijefmodr00pb2kceua13bsk",
+      "5d9lbrin0nbre5hcpck14bgq84",
+      "_ggjryl8snfjx0finzc1b796vkyetzml",
+      "atlassian-sending-domain-verification=64bcde38-9688-4ae8-b5a3-68da90fd346c",
+      "_00xf69p5367r2pxbr3mtxyoy3ey1h3o",
+      "_he9uwpqdhdefblcb58z7nobbe36xk9v",
+      "_5c7a28n4i4wx1xg96d4cajybcvxgm32",
+      "3cqrvvdnwqwxg9n92bscxl03cz6rtjxp",
+      "1A7CBD03-1FDF-463C-AC28-8D6BF1801AAD",
+      "QuoVadis=d50cfe39-e9fc-48ab-b6a6-a433f5a9dde7",
+      "_qh9msm4co364adkaxngoiqzipdqbnqe",
+      "cgq037vcsyfhzhvn584tlwj6xvk362r6",
+      "google-site-verification=0IAsEb2Q9gCbpi5cMrmNBq-KSz-umTyqLiMzNTlHpEo"
+    ],
+    "spf-basics.zh.ch|TXT": [
+      "v=spf1 include:spf.protection.outlook.com include:spf.abxsec.com include:_spfip.aspectra.com a:c.spf.service-now.com -all"
+    ],
+    "spf-other.zh.ch|TXT": [
+      "v=spf1 ip4:49.13.159.203 ip4:80.254.182.95 ip4:195.141.90.161 ip4:77.109.137.163 ip4:159.144.81.1 ip4:212.71.124.231 ip4:212.71.124.232 ip4:193.17.76.252 ip4:91.199.198.252 ip4:194.246.118.22 -all"
+    ]
+  },
+  "http": {
+    "tenant": {
+      "status": 200,
+      "json": {
+        "token_endpoint": "https://login.microsoftonline.com/a020d0ae-094a-4d44-b66c-ac3fe8e90c58/oauth2/v2.0/token",
+        "token_endpoint_auth_methods_supported": [
+          "client_secret_post",
+          "private_key_jwt",
+          "client_secret_basic",
+          "self_signed_tls_client_auth"
+        ],
+        "jwks_uri": "https://login.microsoftonline.com/a020d0ae-094a-4d44-b66c-ac3fe8e90c58/discovery/v2.0/keys",
+        "response_modes_supported": [
+          "query",
+          "fragment",
+          "form_post"
+        ],
+        "subject_types_supported": [
+          "pairwise"
+        ],
+        "id_token_signing_alg_values_supported": [
+          "RS256"
+        ],
+        "response_types_supported": [
+          "code",
+          "id_token",
+          "code id_token",
+          "id_token token"
+        ],
+        "scopes_supported": [
+          "openid",
+          "profile",
+          "email",
+          "offline_access"
+        ],
+        "issuer": "https://login.microsoftonline.com/a020d0ae-094a-4d44-b66c-ac3fe8e90c58/v2.0",
+        "request_uri_parameter_supported": false,
+        "userinfo_endpoint": "https://graph.microsoft.com/oidc/userinfo",
+        "authorization_endpoint": "https://login.microsoftonline.com/a020d0ae-094a-4d44-b66c-ac3fe8e90c58/oauth2/v2.0/authorize",
+        "device_authorization_endpoint": "https://login.microsoftonline.com/a020d0ae-094a-4d44-b66c-ac3fe8e90c58/oauth2/v2.0/devicecode",
+        "http_logout_supported": true,
+        "frontchannel_logout_supported": true,
+        "end_session_endpoint": "https://login.microsoftonline.com/a020d0ae-094a-4d44-b66c-ac3fe8e90c58/oauth2/v2.0/logout",
+        "claims_supported": [
+          "sub",
+          "iss",
+          "cloud_instance_name",
+          "cloud_instance_host_name",
+          "cloud_graph_host_name",
+          "msgraph_host",
+          "aud",
+          "exp",
+          "iat",
+          "auth_time",
+          "acr",
+          "nonce",
+          "preferred_username",
+          "name",
+          "tid",
+          "ver",
+          "at_hash",
+          "c_hash",
+          "email"
+        ],
+        "kerberos_endpoint": "https://login.microsoftonline.com/a020d0ae-094a-4d44-b66c-ac3fe8e90c58/kerberos",
+        "mtls_endpoint_aliases": {
+          "token_endpoint": "https://mtlsauth.microsoft.com/a020d0ae-094a-4d44-b66c-ac3fe8e90c58/oauth2/v2.0/token"
+        },
+        "tls_client_certificate_bound_access_tokens": true,
+        "tenant_region_scope": "EU",
+        "cloud_instance_name": "microsoftonline.com",
+        "cloud_graph_host_name": "graph.windows.net",
+        "msgraph_host": "graph.microsoft.com",
+        "rbac_url": "https://pas.windows.net"
+      }
+    }
+  },
+  "expected": {
+    "domain": "zh.ch",
+    "provider": "ms365",
+    "hq_country": "us",
+    "score": 0.72,
+    "rule": "spf_other_mx",
+    "possible_providers": [],
+    "evidence": [
+      {
+        "kind": "spf",
+        "provider": "ms365",
+        "detail": "SPF include:spf-basics.zh.ch → spf.protection.outlook.com matches ms365",
+        "value": "spf.protection.outlook.com"
+      },
+      {
+        "kind": "autodiscover",
+        "provider": "ms365",
+        "detail": "autodiscover CNAME → autodiscover.outlook.com",
+        "value": "autodiscover.outlook.com"
+      }
+    ],
+    "mx_records": [
+      {
+        "preference": 10,
+        "host": "smtazh01.abxsec.com"
+      },
+      {
+        "preference": 20,
+        "host": "smtasg01.abxsec.com"
+      },
+      {
+        "preference": 110,
+        "host": "smtazh02.abxsec.com"
+      },
+      {
+        "preference": 120,
+        "host": "smtagb02.abxsec.com"
+      }
+    ],
+    "null_mx": false,
+    "mx_networks": [
+      {
+        "host": "smtazh01.abxsec.com",
+        "address": "193.246.95.101",
+        "asn": 9108,
+        "as_name": "ABXnet - Abraxas Informatik AG, CH",
+        "owner_country": "ch"
+      },
+      {
+        "host": "smtasg01.abxsec.com",
+        "address": "193.246.95.121",
+        "asn": 9108,
+        "as_name": "ABXnet - Abraxas Informatik AG, CH",
+        "owner_country": "ch"
+      },
+      {
+        "host": "smtazh02.abxsec.com",
+        "address": "193.246.95.121",
+        "asn": 9108,
+        "as_name": "ABXnet - Abraxas Informatik AG, CH",
+        "owner_country": "ch"
+      },
+      {
+        "host": "smtagb02.abxsec.com",
+        "address": "193.246.95.101",
+        "asn": 9108,
+        "as_name": "ABXnet - Abraxas Informatik AG, CH",
+        "owner_country": "ch"
+      }
+    ],
+    "mx_owner_countries": [
+      "ch"
+    ],
+    "spf_record": "v=spf1 include:spf-basics.zh.ch include:spf-other.zh.ch include:_spf.atlassian.net a:mail.bbw.ch include:spf.mailxpert.ch include:spf-a.opntxtdns.com ip4:185.136.64.128/27 ip4:185.136.65.128/27 ip4:46.140.51.3 ip4:116.203.152.131 ip4:159.144.38.58 ip4:159.144.36.100 ip4:159.144.36.101 ip4:159.144.36.112 ip4:159.144.36.113 -all",
+    "failed_lookups": [],
+    "extended": true,
+    "tenant_id": "a020d0ae-094a-4d44-b66c-ac3fe8e90c58",
+    "tenant_region": "EU",
+    "failed_checks": []
+  }
+}

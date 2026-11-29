@@ -1,0 +1,55 @@
+{
+  "domain": "workmail.aws",
+  "recorded_at": "2026-09-20T18:26:01+00:00",
+  "invariant": {
+    "provider": "unknown",
+    "basis": "the domain publishes no MX record, and no address resolves to a country, so no evidence names a provider",
+    "detected": true
+  },
+  "dns": {
+    "workmail.aws|MX": [],
+    "workmail.aws|TXT": [],
+    "_autodiscover._tcp.workmail.aws|SRV": [],
+    "selector2._domainkey.workmail.aws|CNAME": [],
+    "selector1._domainkey.workmail.aws|CNAME": [],
+    "google2048._domainkey.workmail.aws|CNAME": [],
+    "google._domainkey.workmail.aws|TXT": [],
+    "google._domainkey.workmail.aws|CNAME": [],
+    "autodiscover.workmail.aws|CNAME": []
+  },
+  "http": {
+    "tenant": {
+      "status": 400,
+      "json": {
+        "error": "invalid_tenant",
+        "error_description": "AADSTS90002: Tenant 'workmail.aws' not found. Check to make sure you have the correct tenant ID and are signing into the correct cloud. Check with your subscription administrator, this may happen if there are no active subscriptions for the tenant. Trace ID: 2a294898-047e-4ba3-b490-ebad8b150700 Correlation ID: 6c94f87e-276e-41e9-8e60-1230d89acf40 Timestamp: 2026-09-20 18:26:01Z",
+        "error_codes": [
+          90002
+        ],
+        "timestamp": "2026-09-20 18:26:01Z",
+        "trace_id": "2a294898-047e-4ba3-b490-ebad8b150700",
+        "correlation_id": "6c94f87e-276e-41e9-8e60-1230d89acf40",
+        "error_uri": "https://login.microsoftonline.com/error?code=90002"
+      }
+    }
+  },
+  "expected": {
+    "domain": "workmail.aws",
+    "provider": "unknown",
+    "hq_country": null,
+    "score": 0.0,
+    "rule": "no_mx",
+    "possible_providers": [],
+    "evidence": [],
+    "mx_records": [],
+    "null_mx": false,
+    "mx_networks": [],
+    "mx_owner_countries": [],
+    "spf_record": "",
+    "failed_lookups": [],
+    "extended": true,
+    "tenant_id": null,
+    "tenant_region": null,
+    "failed_checks": []
+  }
+}

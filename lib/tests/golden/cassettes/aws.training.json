@@ -1,0 +1,243 @@
+{
+  "domain": "aws.training",
+  "recorded_at": "2026-09-20T18:25:36+00:00",
+  "invariant": {
+    "provider": "aws",
+    "basis": "MX host inbound-smtp.us-east-1.amazonaws.com is the Amazon SES inbound endpoint; 44.210.166.32 is registered to Amazon",
+    "detected": true
+  },
+  "dns": {
+    "aws.training|MX": [
+      "10 inbound-smtp.us-east-1.amazonaws.com"
+    ],
+    "aws.training|TXT": [
+      "v=spf1 include:amazonses.com include:docebosaas.com ~all"
+    ],
+    "_autodiscover._tcp.aws.training|SRV": [],
+    "inbound-smtp.us-east-1.amazonaws.com|A": [
+      "44.210.166.32",
+      "54.164.173.191",
+      "44.206.9.87",
+      "54.197.5.236",
+      "3.211.210.226"
+    ],
+    "selector2._domainkey.aws.training|CNAME": [],
+    "32.166.210.44.origin.asn.cymru.com|TXT": [
+      "16509 | 44.192.0.0/10 | US | arin | 2019-07-18",
+      "14618 | 44.192.0.0/11 | US | arin | 2019-07-18"
+    ],
+    "87.9.206.44.origin.asn.cymru.com|TXT": [
+      "16509 | 44.192.0.0/10 | US | arin | 2019-07-18",
+      "14618 | 44.192.0.0/11 | US | arin | 2019-07-18"
+    ],
+    "236.5.197.54.origin.asn.cymru.com|TXT": [
+      "14618 | 54.196.0.0/15 | US | arin | 2014-10-23",
+      "16509 | 54.192.0.0/12 | US | arin | 2014-10-23"
+    ],
+    "226.210.211.3.origin.asn.cymru.com|TXT": [
+      "16509 | 3.192.0.0/10 | US | arin | 2018-06-25",
+      "14618 | 3.208.0.0/12 | US | arin | 2018-06-25"
+    ],
+    "google._domainkey.aws.training|CNAME": [],
+    "selector1._domainkey.aws.training|CNAME": [],
+    "google._domainkey.aws.training|TXT": [],
+    "google2048._domainkey.aws.training|CNAME": [],
+    "autodiscover.aws.training|CNAME": [],
+    "191.173.164.54.origin.asn.cymru.com|TXT": [
+      "16509 | 54.160.0.0/12 | US | arin | 2014-10-23",
+      "14618 | 54.164.0.0/15 | US | arin | 2014-10-23"
+    ],
+    "AS14618.asn.cymru.com|TXT": [
+      "14618 | US | arin | 2005-11-04 | AMAZON-AES - Amazon.com, Inc., US"
+    ],
+    "AS16509.asn.cymru.com|TXT": [
+      "16509 | US | arin | 2000-05-04 | AMAZON-02 - Amazon.com, Inc., US"
+    ]
+  },
+  "http": {
+    "tenant": {
+      "status": 400,
+      "json": {
+        "error": "invalid_tenant",
+        "error_description": "AADSTS90002: Tenant 'aws.training' not found. Check to make sure you have the correct tenant ID and are signing into the correct cloud. Check with your subscription administrator, this may happen if there are no active subscriptions for the tenant. Trace ID: 361c8d4b-5ee1-4c3f-afeb-470da45c0701 Correlation ID: 575e92c7-e9ff-4aef-ab15-678bc0b07483 Timestamp: 2026-09-20 18:25:35Z",
+        "error_codes": [
+          90002
+        ],
+        "timestamp": "2026-09-20 18:25:35Z",
+        "trace_id": "361c8d4b-5ee1-4c3f-afeb-470da45c0701",
+        "correlation_id": "575e92c7-e9ff-4aef-ab15-678bc0b07483",
+        "error_uri": "https://login.microsoftonline.com/error?code=90002"
+      }
+    }
+  },
+  "expected": {
+    "domain": "aws.training",
+    "provider": "aws",
+    "hq_country": "us",
+    "score": 0.92,
+    "rule": "mx_spf",
+    "possible_providers": [],
+    "evidence": [
+      {
+        "kind": "mx",
+        "provider": "aws",
+        "detail": "MX inbound-smtp.us-east-1.amazonaws.com matches aws",
+        "value": "inbound-smtp.us-east-1.amazonaws.com"
+      },
+      {
+        "kind": "spf",
+        "provider": "aws",
+        "detail": "SPF include:amazonses.com matches aws",
+        "value": "amazonses.com"
+      },
+      {
+        "kind": "asn",
+        "provider": "aws",
+        "detail": "ASN 16509 matches aws",
+        "value": "16509"
+      },
+      {
+        "kind": "asn",
+        "provider": "aws",
+        "detail": "ASN 14618 matches aws",
+        "value": "14618"
+      },
+      {
+        "kind": "asn",
+        "provider": "aws",
+        "detail": "ASN 16509 matches aws",
+        "value": "16509"
+      },
+      {
+        "kind": "asn",
+        "provider": "aws",
+        "detail": "ASN 14618 matches aws",
+        "value": "14618"
+      },
+      {
+        "kind": "asn",
+        "provider": "aws",
+        "detail": "ASN 16509 matches aws",
+        "value": "16509"
+      },
+      {
+        "kind": "asn",
+        "provider": "aws",
+        "detail": "ASN 14618 matches aws",
+        "value": "14618"
+      },
+      {
+        "kind": "asn",
+        "provider": "aws",
+        "detail": "ASN 14618 matches aws",
+        "value": "14618"
+      },
+      {
+        "kind": "asn",
+        "provider": "aws",
+        "detail": "ASN 16509 matches aws",
+        "value": "16509"
+      },
+      {
+        "kind": "asn",
+        "provider": "aws",
+        "detail": "ASN 16509 matches aws",
+        "value": "16509"
+      },
+      {
+        "kind": "asn",
+        "provider": "aws",
+        "detail": "ASN 14618 matches aws",
+        "value": "14618"
+      }
+    ],
+    "mx_records": [
+      {
+        "preference": 10,
+        "host": "inbound-smtp.us-east-1.amazonaws.com"
+      }
+    ],
+    "null_mx": false,
+    "mx_networks": [
+      {
+        "host": "inbound-smtp.us-east-1.amazonaws.com",
+        "address": "3.211.210.226",
+        "asn": 16509,
+        "as_name": "AMAZON-02 - Amazon.com, Inc., US",
+        "owner_country": "us"
+      },
+      {
+        "host": "inbound-smtp.us-east-1.amazonaws.com",
+        "address": "3.211.210.226",
+        "asn": 14618,
+        "as_name": "AMAZON-AES - Amazon.com, Inc., US",
+        "owner_country": "us"
+      },
+      {
+        "host": "inbound-smtp.us-east-1.amazonaws.com",
+        "address": "44.206.9.87",
+        "asn": 16509,
+        "as_name": "AMAZON-02 - Amazon.com, Inc., US",
+        "owner_country": "us"
+      },
+      {
+        "host": "inbound-smtp.us-east-1.amazonaws.com",
+        "address": "44.206.9.87",
+        "asn": 14618,
+        "as_name": "AMAZON-AES - Amazon.com, Inc., US",
+        "owner_country": "us"
+      },
+      {
+        "host": "inbound-smtp.us-east-1.amazonaws.com",
+        "address": "44.210.166.32",
+        "asn": 16509,
+        "as_name": "AMAZON-02 - Amazon.com, Inc., US",
+        "owner_country": "us"
+      },
+      {
+        "host": "inbound-smtp.us-east-1.amazonaws.com",
+        "address": "44.210.166.32",
+        "asn": 14618,
+        "as_name": "AMAZON-AES - Amazon.com, Inc., US",
+        "owner_country": "us"
+      },
+      {
+        "host": "inbound-smtp.us-east-1.amazonaws.com",
+        "address": "54.164.173.191",
+        "asn": 16509,
+        "as_name": "AMAZON-02 - Amazon.com, Inc., US",
+        "owner_country": "us"
+      },
+      {
+        "host": "inbound-smtp.us-east-1.amazonaws.com",
+        "address": "54.164.173.191",
+        "asn": 14618,
+        "as_name": "AMAZON-AES - Amazon.com, Inc., US",
+        "owner_country": "us"
+      },
+      {
+        "host": "inbound-smtp.us-east-1.amazonaws.com",
+        "address": "54.197.5.236",
+        "asn": 14618,
+        "as_name": "AMAZON-AES - Amazon.com, Inc., US",
+        "owner_country": "us"
+      },
+      {
+        "host": "inbound-smtp.us-east-1.amazonaws.com",
+        "address": "54.197.5.236",
+        "asn": 16509,
+        "as_name": "AMAZON-02 - Amazon.com, Inc., US",
+        "owner_country": "us"
+      }
+    ],
+    "mx_owner_countries": [
+      "us"
+    ],
+    "spf_record": "v=spf1 include:amazonses.com include:docebosaas.com ~all",
+    "failed_lookups": [],
+    "extended": true,
+    "tenant_id": null,
+    "tenant_region": null,
+    "failed_checks": []
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "domain": "python.org",
+  "recorded_at": "2026-09-20T18:25:56+00:00",
+  "invariant": {
+    "provider": "other",
+    "basis": "the single MX host mail.python.org resolves to 188.166.95.178; RIPE lists it as EU-DIGITALOCEAN-NL1, Digital Ocean, country NL, which is not the ch target. The SPF record includes _spf.google.com for outbound mail only, so inbound mail is self-hosted",
+    "detected": true
+  },
+  "dns": {
+    "python.org|MX": [
+      "50 mail.python.org"
+    ],
+    "mail.python.org|A": [
+      "188.166.95.178"
+    ],
+    "python.org|TXT": [
+      "libera-1298aas",
+      "google-site-verification=QALZObrGl2OVG8lWUE40uVSMCAka316yADn9ZfCU5OA",
+      "MS=73147F1EC0843C399CF17F586EC6B8EAF8C57961",
+      "v=spf1 mx ip4:188.166.95.178/32 ip6:2a03:b0c0:2:d0::71:1 include:stspg-customer.com include:_spf.google.com include:mailgun.org ~all",
+      "google-site-verification=9852CbTRhQ51-9gCUayPbGYqJeBle_MXLb6E4AL_qQk",
+      "status-page-domain-verification=9y2klhzbxsgk",
+      "anthropic-domain-verification-x3xt87=cFLP3aL71pAYPZLQR7JKvRhcF",
+      "google-site-verification=dqhMiMzpbkSyEhgjGKyEOMlEg2tF0MSHD7UN-MYfD-M",
+      "_globalsign-domain-verification=B57sRQpmte4G4w-gavZbVNmmNsMxGp5kcL19UP2599",
+      "twilio-domain-verification=1c295667813cc0aaae819ed7657818f8",
+      "google-site-verification=w3b8mU3wU6cZ8uSrj3E_5f1frPejJskDpSp_nMWJ99o",
+      "openai-domain-verification=dv-VgeNijVDgW7g56UZyGIVyKNr",
+      "888acb5757da46ad83b7e341ec544c64"
+    ],
+    "autodiscover.python.org|CNAME": [],
+    "_autodiscover._tcp.python.org|SRV": [],
+    "178.95.166.188.origin.asn.cymru.com|TXT": [
+      "14061 | 188.166.64.0/18 | US | ripencc | 2009-06-05"
+    ],
+    "google2048._domainkey.python.org|CNAME": [],
+    "selector2._domainkey.python.org|CNAME": [],
+    "google._domainkey.python.org|CNAME": [],
+    "selector1._domainkey.python.org|CNAME": [],
+    "google._domainkey.python.org|TXT": [
+      "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCOu1HEs6/+K8nD1TgxnDYPE0Pdsj/eLUEEZYbgBzuMGc9G/kdx5RpOhCiEAhju96049GMcWtrYz4xiRSCkHgtsUXKRpC+uMbOzHywr92QM/y7t+UyV59n9w3l73oIoOYa9TvmJ7VDoShtwd8fb2cyaiKybeXIcf6tzOS9WJsugWQIDAQAB"
+    ],
+    "AS14061.asn.cymru.com|TXT": [
+      "14061 | US | arin | 2012-09-25 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US"
+    ]
+  },
+  "http": {
+    "tenant": {
+      "status": 200,
+      "json": {
+        "token_endpoint": "https://login.microsoftonline.com/13faecd2-f4dc-42b6-8a54-d714cbaac738/oauth2/v2.0/token",
+        "token_endpoint_auth_methods_supported": [
+          "client_secret_post",
+          "private_key_jwt",
+          "client_secret_basic",
+          "self_signed_tls_client_auth"
+        ],
+        "jwks_uri": "https://login.microsoftonline.com/13faecd2-f4dc-42b6-8a54-d714cbaac738/discovery/v2.0/keys",
+        "response_modes_supported": [
+          "query",
+          "fragment",
+          "form_post"
+        ],
+        "subject_types_supported": [
+          "pairwise"
+        ],
+        "id_token_signing_alg_values_supported": [
+          "RS256"
+        ],
+        "response_types_supported": [
+          "code",
+          "id_token",
+          "code id_token",
+          "id_token token"
+        ],
+        "scopes_supported": [
+          "openid",
+          "profile",
+          "email",
+          "offline_access"
+        ],
+        "issuer": "https://login.microsoftonline.com/13faecd2-f4dc-42b6-8a54-d714cbaac738/v2.0",
+        "request_uri_parameter_supported": false,
+        "userinfo_endpoint": "https://graph.microsoft.com/oidc/userinfo",
+        "authorization_endpoint": "https://login.microsoftonline.com/13faecd2-f4dc-42b6-8a54-d714cbaac738/oauth2/v2.0/authorize",
+        "device_authorization_endpoint": "https://login.microsoftonline.com/13faecd2-f4dc-42b6-8a54-d714cbaac738/oauth2/v2.0/devicecode",
+        "http_logout_supported": true,
+        "frontchannel_logout_supported": true,
+        "end_session_endpoint": "https://login.microsoftonline.com/13faecd2-f4dc-42b6-8a54-d714cbaac738/oauth2/v2.0/logout",
+        "claims_supported": [
+          "sub",
+          "iss",
+          "cloud_instance_name",
+          "cloud_instance_host_name",
+          "cloud_graph_host_name",
+          "msgraph_host",
+          "aud",
+          "exp",
+          "iat",
+          "auth_time",
+          "acr",
+          "nonce",
+          "preferred_username",
+          "name",
+          "tid",
+          "ver",
+          "at_hash",
+          "c_hash",
+          "email"
+        ],
+        "kerberos_endpoint": "https://login.microsoftonline.com/13faecd2-f4dc-42b6-8a54-d714cbaac738/kerberos",
+        "mtls_endpoint_aliases": {
+          "token_endpoint": "https://mtlsauth.microsoft.com/13faecd2-f4dc-42b6-8a54-d714cbaac738/oauth2/v2.0/token"
+        },
+        "tls_client_certificate_bound_access_tokens": true,
+        "tenant_region_scope": "NA",
+        "cloud_instance_name": "microsoftonline.com",
+        "cloud_graph_host_name": "graph.windows.net",
+        "msgraph_host": "graph.microsoft.com",
+        "rbac_url": "https://pas.windows.net"
+      }
+    }
+  },
+  "expected": {
+    "domain": "python.org",
+    "provider": "other",
+    "hq_country": null,
+    "score": 0.6,
+    "rule": "other_mx_sender",
+    "possible_providers": [
+      "google"
+    ],
+    "evidence": [
+      {
+        "kind": "spf",
+        "provider": "google",
+        "detail": "SPF include:_spf.google.com matches google",
+        "value": "_spf.google.com"
+      },
+      {
+        "kind": "dkim_key",
+        "provider": "google",
+        "detail": "DKIM key published at google._domainkey.python.org",
+        "value": "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCOu1HEs6/+K8nD1TgxnDYPE0Pdsj/eLUEEZYbgBzuMGc9G/kdx5RpOhCiEAhju96049GMcWtrYz4xiRSCkHgtsUXKRpC+uMbOzHywr92QM/y7t+UyV59n9w3l73oIoOYa9TvmJ7VDoShtwd8fb2cyaiKybeXIcf6tzOS9WJsugWQIDAQAB"
+      }
+    ],
+    "mx_records": [
+      {
+        "preference": 50,
+        "host": "mail.python.org"
+      }
+    ],
+    "null_mx": false,
+    "mx_networks": [
+      {
+        "host": "mail.python.org",
+        "address": "188.166.95.178",
+        "asn": 14061,
+        "as_name": "DIGITALOCEAN-ASN - DigitalOcean, LLC, US",
+        "owner_country": "us"
+      }
+    ],
+    "mx_owner_countries": [
+      "us"
+    ],
+    "spf_record": "v=spf1 mx ip4:188.166.95.178/32 ip6:2a03:b0c0:2:d0::71:1 include:stspg-customer.com include:_spf.google.com include:mailgun.org ~all",
+    "failed_lookups": [],
+    "extended": true,
+    "tenant_id": "13faecd2-f4dc-42b6-8a54-d714cbaac738",
+    "tenant_region": "NA",
+    "failed_checks": []
+  }
+}

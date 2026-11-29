@@ -1,0 +1,310 @@
+{
+  "domain": "microsoft.com",
+  "recorded_at": "2026-09-20T18:25:44+00:00",
+  "invariant": {
+    "provider": "ms365",
+    "basis": "MX host microsoft-com.mail.protection.outlook.com is Exchange Online; 52.101.50.7 is registered to Microsoft Corporation",
+    "detected": true
+  },
+  "dns": {
+    "microsoft.com|MX": [
+      "10 microsoft-com.mail.protection.outlook.com"
+    ],
+    "selector1._domainkey.microsoft.com|CNAME": [
+      "selector1-microsoft-com._domainkey.microsoft.onmicrosoft.com"
+    ],
+    "selector2._domainkey.microsoft.com|CNAME": [
+      "selector2-microsoft-com._domainkey.microsoft.onmicrosoft.com"
+    ],
+    "autodiscover.microsoft.com|CNAME": [
+      "autodiscover.outlook.com"
+    ],
+    "_autodiscover._tcp.microsoft.com|SRV": [],
+    "google._domainkey.microsoft.com|CNAME": [],
+    "google2048._domainkey.microsoft.com|CNAME": [],
+    "google._domainkey.microsoft.com|TXT": [],
+    "microsoft.com|TXT": [
+      "d365mktkey=JlXV17lfZjyvWxNje1qiP390ACSKzTxo5mGqZ3V2BmYx",
+      "google-site-verification=mEAmcTy1e8jIB9W6ENPk2GDg9hjuNytQQRGlK0hPm0c",
+      "d365mktkey=PNcDqkW71x8VOUhcE96aGM4l5PYX1gnlRl6ieXUl5eMx",
+      "d365mktkey=Fu49WtSTeClkHtK7S14227RIVpGwwGrzEsO6RVs1I2Ax",
+      "ms-domain-verification=25524f4b-1476-489c-a086-30f4c5016ecc",
+      "ms-domain-verification=1c4e4677-e58f-4117-8d61-e5b2810388c2",
+      "mixpanel-domain-verify=5803bc4c-5bb6-4ce1-8076-753800097373",
+      "sitecore-domain-verification=1d46cb5467624e33a408d14324874088",
+      "ms-domain-verification=478640ad-6524-43d5-86c4-a914804b9e93",
+      "ms-domain-verification=561512fc-b4ba-4ac7-a946-e464c8f49f1b",
+      "_zx2p8gpzv720db2aqmozy4jhwk2nl43",
+      "airtable-verification=79a09e4a8013ff5737798ffb4ea88eee",
+      "1password-site-verification=35ZTURTFFFDC5BW7GFQKRJ77QM",
+      "d365mktkey=8fEQahTresJms7tZGxGFr94T1zDz36oCbUt1LJc99mox",
+      "d365mktkey=heYmJ57sWrwMjCgIG1xRwTREJrQokUIDtBcNfGuxoWQx",
+      "ms-domain-verification=d6545068-89f7-4432-b947-0b137e8a9fe3",
+      "hcp-domain-verification=3ce174a8b9fba88909633ab13eb1d81ce0123454745d66e500052ed84b7248a1",
+      "v=MCPv1; k=ecdsap384; p=As/XxnDWZFxFwHvRZj+HbG5/ImtAeabLkiOWu1h7wCJQFAR216E9HoYQ5Hy6o7StoQ==",
+      "v=MCPv1; k=ecdsap384; p=AoHTKEi2W8L2P8cf9CoDicIxYiuttTkwtIeFOqYCewBGoRZiiF+9/92saUkIDERGAA==",
+      "v=spf1 include:_spf-a.microsoft.com include:_spf-b.microsoft.com include:_spf-c.microsoft.com include:_spf-ssg-a.msft.net include:_spf1-meo.microsoft.com -all",
+      "ms-domain-verification=65f91178-9dfb-41cd-929d-08d1a38ed607",
+      "v=MCPv1; k=ecdsap384; p=Asc8WWov6gsmCCzn4CSrwRuJIh5SqvaitKz/LlTW+SD54lLC52wzcnWhlTI416p2vw==",
+      "liveramp-site-verification=kxcV8fDH_FUNUZQEcAO6lwgim47f_hNLgMP4VG0PF_Q",
+      "v=MCPv1; k=ecdsap384; p=AqXeTHJ/1FCYeuvJ8dc1B+X3uHaa7m2W0s31vzL4opnrJlSaBdtbWTY8Ti5WiZnu9Q==",
+      "v=MCPv1; k=ecdsap384; p=An4mJIFLRys9h1EvjX18SJs5p1uEF5MHcs2JJLYPrI48C5Qt9FpaZEM0sQTV4JvNYw==",
+      "v=MCPv1; k=ecdsap384; p=A/Mf6IKdZzcHfBvpiVz9rkdPTIcCP5IbRDdEkeP3PgXEXF3mNjorahOwaYlMINBF5A==",
+      "v=MCPv1; k=ecdsap384; p=A8qndBCDJGtFF2+3v/IPIMmM0SaVcrJBoSue7rKob6sUeK7QGeFuWkrtvze3AiqUDA==",
+      "zoom-domain-verification=ZOOM_verify_e97a3d385acb4c47b9b924609a280524",
+      "anthropic-domain-verification-phksss=GZrrKDUR4klRLFCvxyOvqcNGE",
+      "v=MCPv1; k=ecdsap384; p=Azw9+u4M8RoH+bxJidKAZzGDmsPkzY1N4cO7rB/uC5x1RBoNfMyBlH/ott0lpo4pOQ==",
+      "dobtdihqagnr18hea8uv1h1mvq",
+      "atlassian-domain-verification=Sn5AwyIdVgkaRaJA/IKj7ZFMnWeCBnppa9bXGLuJvsakRHH4lYoBxS8g7GVlud9M",
+      "openai-domain-verification=dv-sFtCvKOlWoe31gpoSvs7cqsP",
+      "hpe-greenlake-domain-verification=495143304a3330533363357a57684f6335556f316f55654675523541464d3954",
+      "v=MCPv1; k=ecdsap384; p=A5JeyhIFWFj4/epHJwt29GRUSrFwGSwXhrhDMAUSklMhfXjI7gi/ekY/fQSWToZdCw==",
+      "v=MCPv1; k=ecdsap384; p=A/78JIxAOlNwq8f0T/l50w7zhwQFpEuB8/Jz9CafdXNX7ewOluYpS/EEcSmLgxsHXg==",
+      "d365mktkey=3uc1cf82cpv750lzk70v9bvf2",
+      "facebook-domain-verification=fwzwhbbzwmg5fzgotc2go51olc3566",
+      "google-site-verification=pjPOauSPcrfXOZS9jnPPa5axowcHGCDAl1_86dCqFpk",
+      "fg2t0gov9424p2tdcuo94goe9j",
+      "t7sebee51jrj7vm932k531hipa",
+      "google-site-verification=M--CVfn_YwsV-2FGbCp_HFaEj23BmT0cTF4l8hXgpvM",
+      "google-site-verification=GfDnTUdATPsK1230J0mXbfsYw-3A9BVMVaKSd4DcKgI",
+      "d365mktkey=SxDf1EZxLvMwx6eEZUxzjFFgHoapF8DvtWEUjwq7ZTwx",
+      "hubspot-developer-verification=OTQ5NGIwYWEtODNmZi00YWE1LTkyNmQtNDhjMDMxY2JjNDAx",
+      "d365mktkey=QDa792dLCZhvaAOOCe2Hz6WTzmTssOp1snABhxWibhMx",
+      "d365mktkey=6358r1b7e13hox60tl1uagv14",
+      "google-site-verification=uFg3wr5PWsK8lV029RoXXBBUW0_E6qf1WEWVHhetkOY",
+      "docusign=d5a3737c-c23c-4bd0-9095-d2ff621f2840",
+      "d365mktkey=j2qHWq9BHdaa3ZXZH8x64daJZxEWsFa0dxDeilxDoYYx",
+      "atlassian-domain-verification=xvoaqRfxSg3PnlVnR4xCSOlKyw1Aln0MMxRiKXnwWroFG7vI76TUC8xYb03MwMXv",
+      "workplace-domain-verification=lK0QDLk73xymCYMKUXNpfKAT8TY5Mx",
+      "google-site-verification=uhh5_jbxpcQgnb-A7gDIjlrr5Ef34lA2t2_BAveYpnk",
+      "MS=ms79629062",
+      "d365mktkey=3l6dste9txazu0Qd2zu4135PUB4E35txLxyzJxjkPbsx",
+      "d365mktkey=wbU64GRacxVEQxwcLSQnx0zisXLYzgUbfvsufIqO9ZUx",
+      "linear-domain-verification=iuq6saifcnbe",
+      "d365mktkey=ZGFU0tlXPekPusNHPo5QQQWpVf0gic0xpuKroNy3NQEx"
+    ],
+    "_spf-a.microsoft.com|TXT": [
+      "v=spf1 ip4:216.99.5.67 ip4:216.99.5.68 ip4:202.177.148.100 ip4:203.122.32.250 ip4:202.177.148.110 ip4:213.199.128.139 ip4:213.199.128.145 ip4:207.46.50.72 ip4:207.46.50.82 ip4:65.55.42.224/28 include:spf.protection.outlook.com ~all"
+    ],
+    "_spf-b.microsoft.com|TXT": [
+      "v=spf1 include:_spf-mdm.microsoft.com ip4:207.46.22.35 ip4:207.46.22.98/29 ip4:217.77.141.52 ip4:217.77.141.59 ip4:203.32.4.25 ip4:23.103.224.0/19 ip4:206.191.224.0/19 ip4:65.52.80.137/32 ~all"
+    ],
+    "_spf-c.microsoft.com|TXT": [
+      "v=spf1 ip4:213.199.138.181 ip4:213.199.138.191 ip4:207.46.52.71 ip4:207.46.52.79 ip4:86.61.88.25 ip4:167.220.67.232/29 ip4:157.58.196.96/29 ip4:147.243.128.24 ip4:147.243.128.26 ip4:147.243.1.153 ip4:147.243.1.47 ip4:147.243.1.48 ~all"
+    ],
+    "_spf1-meo.microsoft.com|TXT": [
+      "v=spf1 ip4:52.235.253.128 ip4:20.141.10.196 ip4:20.118.139.208/30 ip4:20.98.194.68/30 ip4:20.83.222.104/30 ip4:20.88.157.184/30 ip4:20.59.80.4/30 ip4:20.51.6.32/30 ip4:20.97.34.220/30 ip4:20.107.239.64/30 ip4:20.105.209.76/30 ip4:20.98.148.156/30 ip4:20.69.8.108/30 ~all"
+    ],
+    "microsoft-com.mail.protection.outlook.com|A": [
+      "52.101.10.5",
+      "52.101.60.2",
+      "52.101.60.68",
+      "52.101.10.16"
+    ],
+    "_spf-mdm.microsoft.com|TXT": [
+      "v=spf1 ip4:134.170.113.0/26 ip4:131.253.30.0/24 ip4:157.56.120.128/26 ip4:134.170.174.0/24 ip4:134.170.141.64/26 ip4:134.170.143.0/24 ip4:157.58.249.3 ip4:65.55.29.77 ip4:131.253.121.0/26 -all"
+    ],
+    "5.10.101.52.origin.asn.cymru.com|TXT": [
+      "8075 | 52.96.0.0/12 | US | arin | 2015-11-24"
+    ],
+    "68.60.101.52.origin.asn.cymru.com|TXT": [
+      "8075 | 52.96.0.0/12 | US | arin | 2015-11-24"
+    ],
+    "2.60.101.52.origin.asn.cymru.com|TXT": [
+      "8075 | 52.96.0.0/12 | US | arin | 2015-11-24"
+    ],
+    "16.10.101.52.origin.asn.cymru.com|TXT": [
+      "8075 | 52.96.0.0/12 | US | arin | 2015-11-24"
+    ],
+    "AS8075.asn.cymru.com|TXT": [
+      "8075 | US | arin | 1997-03-31 | MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US"
+    ]
+  },
+  "http": {
+    "tenant": {
+      "status": 200,
+      "json": {
+        "token_endpoint": "https://login.microsoftonline.com/72f988bf-86f1-41af-91ab-2d7cd011db47/oauth2/v2.0/token",
+        "token_endpoint_auth_methods_supported": [
+          "client_secret_post",
+          "private_key_jwt",
+          "client_secret_basic",
+          "self_signed_tls_client_auth"
+        ],
+        "jwks_uri": "https://login.microsoftonline.com/72f988bf-86f1-41af-91ab-2d7cd011db47/discovery/v2.0/keys",
+        "response_modes_supported": [
+          "query",
+          "fragment",
+          "form_post"
+        ],
+        "subject_types_supported": [
+          "pairwise"
+        ],
+        "id_token_signing_alg_values_supported": [
+          "RS256"
+        ],
+        "response_types_supported": [
+          "code",
+          "id_token",
+          "code id_token",
+          "id_token token"
+        ],
+        "scopes_supported": [
+          "openid",
+          "profile",
+          "email",
+          "offline_access"
+        ],
+        "issuer": "https://login.microsoftonline.com/72f988bf-86f1-41af-91ab-2d7cd011db47/v2.0",
+        "request_uri_parameter_supported": false,
+        "userinfo_endpoint": "https://graph.microsoft.com/oidc/userinfo",
+        "authorization_endpoint": "https://login.microsoftonline.com/72f988bf-86f1-41af-91ab-2d7cd011db47/oauth2/v2.0/authorize",
+        "device_authorization_endpoint": "https://login.microsoftonline.com/72f988bf-86f1-41af-91ab-2d7cd011db47/oauth2/v2.0/devicecode",
+        "http_logout_supported": true,
+        "frontchannel_logout_supported": true,
+        "end_session_endpoint": "https://login.microsoftonline.com/72f988bf-86f1-41af-91ab-2d7cd011db47/oauth2/v2.0/logout",
+        "claims_supported": [
+          "sub",
+          "iss",
+          "cloud_instance_name",
+          "cloud_instance_host_name",
+          "cloud_graph_host_name",
+          "msgraph_host",
+          "aud",
+          "exp",
+          "iat",
+          "auth_time",
+          "acr",
+          "nonce",
+          "preferred_username",
+          "name",
+          "tid",
+          "ver",
+          "at_hash",
+          "c_hash",
+          "email"
+        ],
+        "kerberos_endpoint": "https://login.microsoftonline.com/72f988bf-86f1-41af-91ab-2d7cd011db47/kerberos",
+        "mtls_endpoint_aliases": {
+          "token_endpoint": "https://mtlsauth.microsoft.com/72f988bf-86f1-41af-91ab-2d7cd011db47/oauth2/v2.0/token"
+        },
+        "tls_client_certificate_bound_access_tokens": true,
+        "tenant_region_scope": "WW",
+        "cloud_instance_name": "microsoftonline.com",
+        "cloud_graph_host_name": "graph.windows.net",
+        "msgraph_host": "graph.microsoft.com",
+        "rbac_url": "https://pas.windows.net"
+      }
+    }
+  },
+  "expected": {
+    "domain": "microsoft.com",
+    "provider": "ms365",
+    "hq_country": "us",
+    "score": 0.96,
+    "rule": "mx_spf",
+    "possible_providers": [],
+    "evidence": [
+      {
+        "kind": "mx",
+        "provider": "ms365",
+        "detail": "MX microsoft-com.mail.protection.outlook.com matches ms365",
+        "value": "microsoft-com.mail.protection.outlook.com"
+      },
+      {
+        "kind": "spf",
+        "provider": "ms365",
+        "detail": "SPF include:_spf-a.microsoft.com → spf.protection.outlook.com matches ms365",
+        "value": "spf.protection.outlook.com"
+      },
+      {
+        "kind": "dkim",
+        "provider": "ms365",
+        "detail": "DKIM selector1._domainkey.microsoft.com CNAME → selector1-microsoft-com._domainkey.microsoft.onmicrosoft.com",
+        "value": "selector1-microsoft-com._domainkey.microsoft.onmicrosoft.com"
+      },
+      {
+        "kind": "dkim",
+        "provider": "ms365",
+        "detail": "DKIM selector2._domainkey.microsoft.com CNAME → selector2-microsoft-com._domainkey.microsoft.onmicrosoft.com",
+        "value": "selector2-microsoft-com._domainkey.microsoft.onmicrosoft.com"
+      },
+      {
+        "kind": "autodiscover",
+        "provider": "ms365",
+        "detail": "autodiscover CNAME → autodiscover.outlook.com",
+        "value": "autodiscover.outlook.com"
+      },
+      {
+        "kind": "asn",
+        "provider": "ms365",
+        "detail": "ASN 8075 matches ms365",
+        "value": "8075"
+      },
+      {
+        "kind": "asn",
+        "provider": "ms365",
+        "detail": "ASN 8075 matches ms365",
+        "value": "8075"
+      },
+      {
+        "kind": "asn",
+        "provider": "ms365",
+        "detail": "ASN 8075 matches ms365",
+        "value": "8075"
+      },
+      {
+        "kind": "asn",
+        "provider": "ms365",
+        "detail": "ASN 8075 matches ms365",
+        "value": "8075"
+      }
+    ],
+    "mx_records": [
+      {
+        "preference": 10,
+        "host": "microsoft-com.mail.protection.outlook.com"
+      }
+    ],
+    "null_mx": false,
+    "mx_networks": [
+      {
+        "host": "microsoft-com.mail.protection.outlook.com",
+        "address": "52.101.10.16",
+        "asn": 8075,
+        "as_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "owner_country": "us"
+      },
+      {
+        "host": "microsoft-com.mail.protection.outlook.com",
+        "address": "52.101.10.5",
+        "asn": 8075,
+        "as_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "owner_country": "us"
+      },
+      {
+        "host": "microsoft-com.mail.protection.outlook.com",
+        "address": "52.101.60.2",
+        "asn": 8075,
+        "as_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "owner_country": "us"
+      },
+      {
+        "host": "microsoft-com.mail.protection.outlook.com",
+        "address": "52.101.60.68",
+        "asn": 8075,
+        "as_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "owner_country": "us"
+      }
+    ],
+    "mx_owner_countries": [
+      "us"
+    ],
+    "spf_record": "v=spf1 include:_spf-a.microsoft.com include:_spf-b.microsoft.com include:_spf-c.microsoft.com include:_spf-ssg-a.msft.net include:_spf1-meo.microsoft.com -all",
+    "failed_lookups": [],
+    "extended": true,
+    "tenant_id": "72f988bf-86f1-41af-91ab-2d7cd011db47",
+    "tenant_region": "WW",
+    "failed_checks": []
+  }
+}

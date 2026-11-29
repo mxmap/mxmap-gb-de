@@ -1,0 +1,240 @@
+{
+  "domain": "google.com",
+  "recorded_at": "2026-09-20T18:25:40+00:00",
+  "invariant": {
+    "provider": "google",
+    "basis": "MX host smtp.google.com is a Google Workspace inbound server; 142.251.127.27 is registered to Google LLC",
+    "detected": true
+  },
+  "dns": {
+    "google.com|MX": [
+      "10 smtp.google.com"
+    ],
+    "google.com|TXT": [
+      "docusign=05958488-4752-4ef2-95eb-aa7ba8a3bd0e",
+      "v=spf1 include:_spf.google.com ~all",
+      "facebook-domain-verification=22rm551cu4k0ab0bxsw536tlds4h95",
+      "google-site-verification=TV9-DBe4R80X4v0M4U_bd_J9cpOJM0nikft0jAgjmsQ",
+      "docusign=1b0a6754-49b1-4db5-8540-d2c12664b289",
+      "google-site-verification=wD8N7i1JTNTkezJ49swvWW48f8_9xveREV4oB-0Hf5o",
+      "onetrust-domain-verification=0d477fe608074e6f9c12bca7826035cc",
+      "google-site-verification=4ibFUgB-wXLQ_S7vsXVomSTVamuOXBiVAzpR5IZ87D0",
+      "globalsign-smime-dv=CDYX+XFHUw2wml6/Gb8+59BsH31KzUr6c1l2BPvqKX8=",
+      "cisco-ci-domain-verification=47c38bc8c4b74b7233e9053220c1bbe76bcc1cd33c7acf7acd36cd6a5332004b",
+      "apple-domain-verification=30afIBcvSuDV2PLX",
+      "MS=E4A68B9AB2BB9670BCE15412F62916164C0B20BB",
+      "onetrust-domain-verification=6d685f1d41a94696ad7ef771f68993e0",
+      "arcules-domain-verification=2R4t5G7nI6tRCo61lpxxbLksPYstxhGmtV75cpr8x9K",
+      "work-accounts-domain-verification=Tcj6JjIMZOw2KsSEw2Nt2rLae89tN6",
+      "_r4rd1pvwyrpi7sw4a3hzmw8e51yh9td",
+      "Z29vZ2xl"
+    ],
+    "autodiscover.google.com|CNAME": [],
+    "smtp.google.com|A": [
+      "142.251.127.26",
+      "74.125.206.27",
+      "142.251.127.27",
+      "64.233.166.27"
+    ],
+    "selector2._domainkey.google.com|CNAME": [],
+    "google._domainkey.google.com|CNAME": [],
+    "google2048._domainkey.google.com|CNAME": [],
+    "google._domainkey.google.com|TXT": [],
+    "26.127.251.142.origin.asn.cymru.com|TXT": [
+      "15169 | 142.251.127.0/24 | US | arin | 2012-05-24"
+    ],
+    "27.127.251.142.origin.asn.cymru.com|TXT": [
+      "15169 | 142.251.127.0/24 | US | arin | 2012-05-24"
+    ],
+    "_spf.google.com|TXT": [
+      "v=spf1 ip4:74.125.0.0/16 ip4:209.85.128.0/17 ip6:2001:4860:4864::/56 ip6:2404:6800:4864::/56 ip6:2607:f8b0:4864::/56 ip6:2800:3f0:4864::/56 ip6:2a00:1450:4864::/56 ip6:2c0f:fb50:4864::/56 ~all"
+    ],
+    "selector1._domainkey.google.com|CNAME": [],
+    "_autodiscover._tcp.google.com|SRV": [],
+    "27.206.125.74.origin.asn.cymru.com|TXT": [
+      "15169 | 74.125.206.0/24 | US | arin | 2007-03-13"
+    ],
+    "27.166.233.64.origin.asn.cymru.com|TXT": [
+      "15169 | 64.233.160.0/19 | US | arin | 2003-08-18",
+      "15169 | 64.233.166.0/24 | US | arin | 2003-08-18"
+    ],
+    "AS15169.asn.cymru.com|TXT": [
+      "15169 | US | arin | 2000-03-30 | GOOGLE - Google LLC, US"
+    ]
+  },
+  "http": {
+    "tenant": {
+      "status": 200,
+      "json": {
+        "token_endpoint": "https://login.microsoftonline.com/0f8cb250-b44f-4acd-b24e-2524ef9f85ac/oauth2/v2.0/token",
+        "token_endpoint_auth_methods_supported": [
+          "client_secret_post",
+          "private_key_jwt",
+          "client_secret_basic",
+          "self_signed_tls_client_auth"
+        ],
+        "jwks_uri": "https://login.microsoftonline.com/0f8cb250-b44f-4acd-b24e-2524ef9f85ac/discovery/v2.0/keys",
+        "response_modes_supported": [
+          "query",
+          "fragment",
+          "form_post"
+        ],
+        "subject_types_supported": [
+          "pairwise"
+        ],
+        "id_token_signing_alg_values_supported": [
+          "RS256"
+        ],
+        "response_types_supported": [
+          "code",
+          "id_token",
+          "code id_token",
+          "id_token token"
+        ],
+        "scopes_supported": [
+          "openid",
+          "profile",
+          "email",
+          "offline_access"
+        ],
+        "issuer": "https://login.microsoftonline.com/0f8cb250-b44f-4acd-b24e-2524ef9f85ac/v2.0",
+        "request_uri_parameter_supported": false,
+        "userinfo_endpoint": "https://graph.microsoft.com/oidc/userinfo",
+        "authorization_endpoint": "https://login.microsoftonline.com/0f8cb250-b44f-4acd-b24e-2524ef9f85ac/oauth2/v2.0/authorize",
+        "device_authorization_endpoint": "https://login.microsoftonline.com/0f8cb250-b44f-4acd-b24e-2524ef9f85ac/oauth2/v2.0/devicecode",
+        "http_logout_supported": true,
+        "frontchannel_logout_supported": true,
+        "end_session_endpoint": "https://login.microsoftonline.com/0f8cb250-b44f-4acd-b24e-2524ef9f85ac/oauth2/v2.0/logout",
+        "claims_supported": [
+          "sub",
+          "iss",
+          "cloud_instance_name",
+          "cloud_instance_host_name",
+          "cloud_graph_host_name",
+          "msgraph_host",
+          "aud",
+          "exp",
+          "iat",
+          "auth_time",
+          "acr",
+          "nonce",
+          "preferred_username",
+          "name",
+          "tid",
+          "ver",
+          "at_hash",
+          "c_hash",
+          "email"
+        ],
+        "kerberos_endpoint": "https://login.microsoftonline.com/0f8cb250-b44f-4acd-b24e-2524ef9f85ac/kerberos",
+        "mtls_endpoint_aliases": {
+          "token_endpoint": "https://mtlsauth.microsoft.com/0f8cb250-b44f-4acd-b24e-2524ef9f85ac/oauth2/v2.0/token"
+        },
+        "tls_client_certificate_bound_access_tokens": true,
+        "tenant_region_scope": "NA",
+        "cloud_instance_name": "microsoftonline.com",
+        "cloud_graph_host_name": "graph.windows.net",
+        "msgraph_host": "graph.microsoft.com",
+        "rbac_url": "https://pas.windows.net"
+      }
+    }
+  },
+  "expected": {
+    "domain": "google.com",
+    "provider": "google",
+    "hq_country": "us",
+    "score": 0.92,
+    "rule": "mx_spf",
+    "possible_providers": [],
+    "evidence": [
+      {
+        "kind": "mx",
+        "provider": "google",
+        "detail": "MX smtp.google.com matches google",
+        "value": "smtp.google.com"
+      },
+      {
+        "kind": "spf",
+        "provider": "google",
+        "detail": "SPF include:_spf.google.com matches google",
+        "value": "_spf.google.com"
+      },
+      {
+        "kind": "asn",
+        "provider": "google",
+        "detail": "ASN 15169 matches google",
+        "value": "15169"
+      },
+      {
+        "kind": "asn",
+        "provider": "google",
+        "detail": "ASN 15169 matches google",
+        "value": "15169"
+      },
+      {
+        "kind": "asn",
+        "provider": "google",
+        "detail": "ASN 15169 matches google",
+        "value": "15169"
+      },
+      {
+        "kind": "asn",
+        "provider": "google",
+        "detail": "ASN 15169 matches google",
+        "value": "15169"
+      },
+      {
+        "kind": "asn",
+        "provider": "google",
+        "detail": "ASN 15169 matches google",
+        "value": "15169"
+      }
+    ],
+    "mx_records": [
+      {
+        "preference": 10,
+        "host": "smtp.google.com"
+      }
+    ],
+    "null_mx": false,
+    "mx_networks": [
+      {
+        "host": "smtp.google.com",
+        "address": "142.251.127.26",
+        "asn": 15169,
+        "as_name": "GOOGLE - Google LLC, US",
+        "owner_country": "us"
+      },
+      {
+        "host": "smtp.google.com",
+        "address": "142.251.127.27",
+        "asn": 15169,
+        "as_name": "GOOGLE - Google LLC, US",
+        "owner_country": "us"
+      },
+      {
+        "host": "smtp.google.com",
+        "address": "64.233.166.27",
+        "asn": 15169,
+        "as_name": "GOOGLE - Google LLC, US",
+        "owner_country": "us"
+      },
+      {
+        "host": "smtp.google.com",
+        "address": "74.125.206.27",
+        "asn": 15169,
+        "as_name": "GOOGLE - Google LLC, US",
+        "owner_country": "us"
+      }
+    ],
+    "mx_owner_countries": [
+      "us"
+    ],
+    "spf_record": "v=spf1 include:_spf.google.com ~all",
+    "failed_lookups": [],
+    "extended": true,
+    "tenant_id": "0f8cb250-b44f-4acd-b24e-2524ef9f85ac",
+    "tenant_region": "NA",
+    "failed_checks": []
+  }
+}

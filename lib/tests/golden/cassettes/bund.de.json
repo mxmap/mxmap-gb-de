@@ -1,0 +1,111 @@
+{
+  "domain": "bund.de",
+  "recorded_at": "2026-09-20T18:25:37+00:00",
+  "invariant": {
+    "provider": "other",
+    "basis": "MX hosts mx1.bund.de and mx2.bund.de; RIPE lists 77.87.224.131 as DE-GOVERNMENT, country DE, which is not the ch target",
+    "detected": true
+  },
+  "dns": {
+    "bund.de|MX": [
+      "10 mx2.bund.de",
+      "10 mx1.bund.de"
+    ],
+    "bund.de|TXT": [
+      "_telesec-domain-validation=352707_2025-09-04_rb1aJoObaIuCWj0zEKXZFVBWqVv8F5UedQvOsTJ0LtYO9kpjvC",
+      "_f161jc5o8k84krft5uau92sn4a9mry5",
+      "v=spf1 include:_spf1.bund.de -all",
+      "_telesec-domain-validation=352707_2026-08-24_vkhulXTRcHRpAYRP1VYW7UJyrrU0excWhdMYWItuZwtFwPTCxr",
+      "D-TRUST=58V6E2U95YJMJGTW2NX9OYI",
+      "google-site-verification=MmTHvNhgta9Vjbn38MQ1AkyRi_IawFr1HtCaejz5Qr4"
+    ],
+    "mx1.bund.de|A": [
+      "77.87.224.131"
+    ],
+    "autodiscover.bund.de|CNAME": [],
+    "google._domainkey.bund.de|TXT": [],
+    "mx2.bund.de|A": [
+      "77.87.228.115"
+    ],
+    "_autodiscover._tcp.bund.de|SRV": [],
+    "google2048._domainkey.bund.de|CNAME": [],
+    "selector2._domainkey.bund.de|CNAME": [],
+    "selector1._domainkey.bund.de|CNAME": [],
+    "google._domainkey.bund.de|CNAME": [],
+    "115.228.87.77.origin.asn.cymru.com|TXT": [
+      "49234 | 77.87.228.0/22 | DE | ripencc | 2007-08-10",
+      "49234 | 77.87.224.0/21 | DE | ripencc | 2007-08-10"
+    ],
+    "_spf1.bund.de|TXT": [
+      "v=spf1 ip4:77.87.228.72/29 ip4:77.87.224.104/29 ip4:77.87.224.128/28 ip4:77.87.228.112/28 include:_spf1.bfinv.de -all"
+    ],
+    "131.224.87.77.origin.asn.cymru.com|TXT": [
+      "49234 | 77.87.224.0/22 | DE | ripencc | 2007-08-10",
+      "49234 | 77.87.224.0/21 | DE | ripencc | 2007-08-10"
+    ],
+    "AS49234.asn.cymru.com|TXT": [
+      "49234 | DE | ripencc | 2009-05-04 | BDBOS-AS3 - Bundesministerium des Innern und fuer Heimat, DE"
+    ]
+  },
+  "http": {
+    "tenant": {
+      "status": 400,
+      "json": {
+        "error": "invalid_tenant",
+        "error_description": "AADSTS90002: Tenant 'bund.de' not found. Check to make sure you have the correct tenant ID and are signing into the correct cloud. Check with your subscription administrator, this may happen if there are no active subscriptions for the tenant. Trace ID: e1020e91-f6c6-40b1-86f4-98f3e7256c00 Correlation ID: f4ae7461-fc22-446d-927d-5248823af41d Timestamp: 2026-09-20 18:25:37Z",
+        "error_codes": [
+          90002
+        ],
+        "timestamp": "2026-09-20 18:25:37Z",
+        "trace_id": "e1020e91-f6c6-40b1-86f4-98f3e7256c00",
+        "correlation_id": "f4ae7461-fc22-446d-927d-5248823af41d",
+        "error_uri": "https://login.microsoftonline.com/error?code=90002"
+      }
+    }
+  },
+  "expected": {
+    "domain": "bund.de",
+    "provider": "other",
+    "hq_country": null,
+    "score": 0.8,
+    "rule": "other_mx",
+    "possible_providers": [],
+    "evidence": [],
+    "mx_records": [
+      {
+        "preference": 10,
+        "host": "mx1.bund.de"
+      },
+      {
+        "preference": 10,
+        "host": "mx2.bund.de"
+      }
+    ],
+    "null_mx": false,
+    "mx_networks": [
+      {
+        "host": "mx1.bund.de",
+        "address": "77.87.224.131",
+        "asn": 49234,
+        "as_name": "BDBOS-AS3 - Bundesministerium des Innern und fuer Heimat, DE",
+        "owner_country": "de"
+      },
+      {
+        "host": "mx2.bund.de",
+        "address": "77.87.228.115",
+        "asn": 49234,
+        "as_name": "BDBOS-AS3 - Bundesministerium des Innern und fuer Heimat, DE",
+        "owner_country": "de"
+      }
+    ],
+    "mx_owner_countries": [
+      "de"
+    ],
+    "spf_record": "v=spf1 include:_spf1.bund.de -all",
+    "failed_lookups": [],
+    "extended": true,
+    "tenant_id": null,
+    "tenant_region": null,
+    "failed_checks": []
+  }
+}

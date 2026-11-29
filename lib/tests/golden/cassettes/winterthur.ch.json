@@ -1,0 +1,59 @@
+{
+  "domain": "winterthur.ch",
+  "recorded_at": "2026-09-20T18:26:01+00:00",
+  "invariant": {
+    "provider": "unknown",
+    "basis": "the domain publishes no MX record and an SPF record of v=spf1 -all, so it neither receives nor sends mail",
+    "detected": true
+  },
+  "dns": {
+    "winterthur.ch|MX": [],
+    "winterthur.ch|TXT": [
+      "swisssign-check=Upa24TpqVyx-maBX2uQmndtPhjY",
+      "google-site-verification=3Gt5RVeztcf3h4GM3r7sE0ib7wtbOgTxBQ0T-FXpsj4",
+      "v=spf1 -all"
+    ],
+    "selector1._domainkey.winterthur.ch|CNAME": [],
+    "_autodiscover._tcp.winterthur.ch|SRV": [],
+    "autodiscover.winterthur.ch|CNAME": [],
+    "google2048._domainkey.winterthur.ch|CNAME": [],
+    "selector2._domainkey.winterthur.ch|CNAME": [],
+    "google._domainkey.winterthur.ch|CNAME": [],
+    "google._domainkey.winterthur.ch|TXT": []
+  },
+  "http": {
+    "tenant": {
+      "status": 400,
+      "json": {
+        "error": "invalid_tenant",
+        "error_description": "AADSTS90002: Tenant 'winterthur.ch' not found. Check to make sure you have the correct tenant ID and are signing into the correct cloud. Check with your subscription administrator, this may happen if there are no active subscriptions for the tenant. Trace ID: 56dc354a-01a8-4944-bed4-c9453ca3fc00 Correlation ID: d3b7594c-2565-47bc-bbc1-0f2fcc8d4db4 Timestamp: 2026-09-20 18:25:58Z",
+        "error_codes": [
+          90002
+        ],
+        "timestamp": "2026-09-20 18:25:58Z",
+        "trace_id": "56dc354a-01a8-4944-bed4-c9453ca3fc00",
+        "correlation_id": "d3b7594c-2565-47bc-bbc1-0f2fcc8d4db4",
+        "error_uri": "https://login.microsoftonline.com/error?code=90002"
+      }
+    }
+  },
+  "expected": {
+    "domain": "winterthur.ch",
+    "provider": "unknown",
+    "hq_country": null,
+    "score": 0.0,
+    "rule": "no_mx",
+    "possible_providers": [],
+    "evidence": [],
+    "mx_records": [],
+    "null_mx": false,
+    "mx_networks": [],
+    "mx_owner_countries": [],
+    "spf_record": "v=spf1 -all",
+    "failed_lookups": [],
+    "extended": true,
+    "tenant_id": null,
+    "tenant_region": null,
+    "failed_checks": []
+  }
+}

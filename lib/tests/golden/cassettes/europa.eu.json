@@ -1,0 +1,270 @@
+{
+  "domain": "europa.eu",
+  "recorded_at": "2026-09-20T18:25:39+00:00",
+  "invariant": {
+    "provider": "ms365",
+    "basis": "the MX list holds the Proofpoint gateway (pphosted.com) at preference 10 and europa-eu.mail.protection.outlook.com at preference 30, so the mailboxes are in Exchange Online behind the gateway",
+    "detected": true
+  },
+  "dns": {
+    "europa.eu|MX": [
+      "10 mxb-00244802.gslb.pphosted.com",
+      "10 mxa-00244802.gslb.pphosted.com",
+      "30 europa-eu.mail.protection.outlook.com"
+    ],
+    "selector1._domainkey.europa.eu|CNAME": [],
+    "google._domainkey.europa.eu|CNAME": [],
+    "google._domainkey.europa.eu|TXT": [],
+    "google2048._domainkey.europa.eu|CNAME": [],
+    "selector2._domainkey.europa.eu|CNAME": [],
+    "europa-eu.mail.protection.outlook.com|A": [
+      "52.101.73.123",
+      "52.101.68.21",
+      "52.101.68.27",
+      "52.101.91.156"
+    ],
+    "autodiscover.europa.eu|CNAME": [],
+    "_autodiscover._tcp.europa.eu|SRV": [],
+    "mxb-00244802.gslb.pphosted.com|A": [
+      "185.132.180.112"
+    ],
+    "mxa-00244802.gslb.pphosted.com|A": [
+      "185.183.28.74"
+    ],
+    "74.28.183.185.origin.asn.cymru.com|TXT": [
+      "52129 | 185.183.28.0/24 | US | ripencc | 2016-12-20",
+      "52129 | 185.183.28.0/22 | US | ripencc | 2016-12-20"
+    ],
+    "112.180.132.185.origin.asn.cymru.com|TXT": [
+      "52129 | 185.132.180.0/24 | GB | ripencc | 2015-12-23",
+      "52129 | 185.132.180.0/22 | GB | ripencc | 2015-12-23"
+    ],
+    "123.73.101.52.origin.asn.cymru.com|TXT": [
+      "8075 | 52.96.0.0/12 | US | arin | 2015-11-24"
+    ],
+    "europa.eu|TXT": [
+      "pnfm8n4m7lmp9d1pajbg9r75kg",
+      "35HsndgfVFDTReSgRvCjY3t5wlWjYsLllfUgRIpuDfk=",
+      "DN6kiCaIRHg011SWPd/y5wK0nF1lAB0vxkimTgK6YHQ=",
+      "globalsign-domain-verification=1DAC9871AC98A3037988017AF30FA87F",
+      "585pfn277okgsr6eqq5cp66kjc",
+      "yjh4bgq2dh9j194hj56s9ykgzf2nkh0g",
+      "OSSRH-80601",
+      "s5okgqb037ach4jjok6997blj7",
+      "2y8xxj7q7dt3hxkh7zk1psbz59cz0q12",
+      "google-site-verification=OjhPSDIP2VIXIUH7hMv7CrLWwkyvnVgBdU-VcMHDoUI",
+      "nebYTcEacNoHj/N4hQzlTm96MnMnc30ILD2tZb2NsjM=",
+      "v1he8htvegs2u8pk09img207mh",
+      "_telesec-domain-validation=A04C937E41A9E22C91DC0F50FD4D6C9095ABAC1B09A81560305F2710373C16DB",
+      "v1inc38ais4eor8dd2be59ap7v",
+      "MS=ms27630582",
+      "qjN-z-oil6MiHrTAeEPV9832p9-1ewZQs8CEFV8idpU",
+      "WM+KEtZ8csQ1+YoyvDY+JophT0DYfsjJsYeNgkkxH8o=",
+      "v=spf1 -all",
+      "globalsign-domain-verification=EE82C636B37B31C32CDDE24375C410A9",
+      "globalsign-domain-verification=B762A73F73CF60DC20EC10D5BCC1F69F",
+      "google-site-verification=C0d5wiXRs2yokw7eUIL5Gz1825U9-M-HumwMZZYC7co"
+    ],
+    "27.68.101.52.origin.asn.cymru.com|TXT": [
+      "8075 | 52.96.0.0/12 | US | arin | 2015-11-24"
+    ],
+    "156.91.101.52.origin.asn.cymru.com|TXT": [
+      "8075 | 52.96.0.0/12 | US | arin | 2015-11-24"
+    ],
+    "21.68.101.52.origin.asn.cymru.com|TXT": [
+      "8075 | 52.96.0.0/12 | US | arin | 2015-11-24"
+    ],
+    "AS8075.asn.cymru.com|TXT": [
+      "8075 | US | arin | 1997-03-31 | MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US"
+    ],
+    "AS52129.asn.cymru.com|TXT": [
+      "52129 | US | ripencc | 2011-01-05 | PROOFPOINT-ASN-EU - Proofpoint, Inc., US"
+    ]
+  },
+  "http": {
+    "tenant": {
+      "status": 200,
+      "json": {
+        "token_endpoint": "https://login.microsoftonline.com/b24c8b06-522c-46fe-9080-70926f8dddb1/oauth2/v2.0/token",
+        "token_endpoint_auth_methods_supported": [
+          "client_secret_post",
+          "private_key_jwt",
+          "client_secret_basic",
+          "self_signed_tls_client_auth"
+        ],
+        "jwks_uri": "https://login.microsoftonline.com/b24c8b06-522c-46fe-9080-70926f8dddb1/discovery/v2.0/keys",
+        "response_modes_supported": [
+          "query",
+          "fragment",
+          "form_post"
+        ],
+        "subject_types_supported": [
+          "pairwise"
+        ],
+        "id_token_signing_alg_values_supported": [
+          "RS256"
+        ],
+        "response_types_supported": [
+          "code",
+          "id_token",
+          "code id_token",
+          "id_token token"
+        ],
+        "scopes_supported": [
+          "openid",
+          "profile",
+          "email",
+          "offline_access"
+        ],
+        "issuer": "https://login.microsoftonline.com/b24c8b06-522c-46fe-9080-70926f8dddb1/v2.0",
+        "request_uri_parameter_supported": false,
+        "userinfo_endpoint": "https://graph.microsoft.com/oidc/userinfo",
+        "authorization_endpoint": "https://login.microsoftonline.com/b24c8b06-522c-46fe-9080-70926f8dddb1/oauth2/v2.0/authorize",
+        "device_authorization_endpoint": "https://login.microsoftonline.com/b24c8b06-522c-46fe-9080-70926f8dddb1/oauth2/v2.0/devicecode",
+        "http_logout_supported": true,
+        "frontchannel_logout_supported": true,
+        "end_session_endpoint": "https://login.microsoftonline.com/b24c8b06-522c-46fe-9080-70926f8dddb1/oauth2/v2.0/logout",
+        "claims_supported": [
+          "sub",
+          "iss",
+          "cloud_instance_name",
+          "cloud_instance_host_name",
+          "cloud_graph_host_name",
+          "msgraph_host",
+          "aud",
+          "exp",
+          "iat",
+          "auth_time",
+          "acr",
+          "nonce",
+          "preferred_username",
+          "name",
+          "tid",
+          "ver",
+          "at_hash",
+          "c_hash",
+          "email"
+        ],
+        "kerberos_endpoint": "https://login.microsoftonline.com/b24c8b06-522c-46fe-9080-70926f8dddb1/kerberos",
+        "mtls_endpoint_aliases": {
+          "token_endpoint": "https://mtlsauth.microsoft.com/b24c8b06-522c-46fe-9080-70926f8dddb1/oauth2/v2.0/token"
+        },
+        "tls_client_certificate_bound_access_tokens": true,
+        "tenant_region_scope": "EU",
+        "cloud_instance_name": "microsoftonline.com",
+        "cloud_graph_host_name": "graph.windows.net",
+        "msgraph_host": "graph.microsoft.com",
+        "rbac_url": "https://pas.windows.net"
+      }
+    }
+  },
+  "expected": {
+    "domain": "europa.eu",
+    "provider": "ms365",
+    "hq_country": "us",
+    "score": 0.8200000000000001,
+    "rule": "mx_only",
+    "possible_providers": [],
+    "evidence": [
+      {
+        "kind": "mx",
+        "provider": "ms365",
+        "detail": "MX europa-eu.mail.protection.outlook.com matches ms365",
+        "value": "europa-eu.mail.protection.outlook.com"
+      },
+      {
+        "kind": "asn",
+        "provider": "ms365",
+        "detail": "ASN 8075 matches ms365",
+        "value": "8075"
+      },
+      {
+        "kind": "asn",
+        "provider": "ms365",
+        "detail": "ASN 8075 matches ms365",
+        "value": "8075"
+      },
+      {
+        "kind": "asn",
+        "provider": "ms365",
+        "detail": "ASN 8075 matches ms365",
+        "value": "8075"
+      },
+      {
+        "kind": "asn",
+        "provider": "ms365",
+        "detail": "ASN 8075 matches ms365",
+        "value": "8075"
+      }
+    ],
+    "mx_records": [
+      {
+        "preference": 10,
+        "host": "mxa-00244802.gslb.pphosted.com"
+      },
+      {
+        "preference": 10,
+        "host": "mxb-00244802.gslb.pphosted.com"
+      },
+      {
+        "preference": 30,
+        "host": "europa-eu.mail.protection.outlook.com"
+      }
+    ],
+    "null_mx": false,
+    "mx_networks": [
+      {
+        "host": "mxa-00244802.gslb.pphosted.com",
+        "address": "185.183.28.74",
+        "asn": 52129,
+        "as_name": "PROOFPOINT-ASN-EU - Proofpoint, Inc., US",
+        "owner_country": "us"
+      },
+      {
+        "host": "mxb-00244802.gslb.pphosted.com",
+        "address": "185.132.180.112",
+        "asn": 52129,
+        "as_name": "PROOFPOINT-ASN-EU - Proofpoint, Inc., US",
+        "owner_country": "gb"
+      },
+      {
+        "host": "europa-eu.mail.protection.outlook.com",
+        "address": "52.101.68.21",
+        "asn": 8075,
+        "as_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "owner_country": "us"
+      },
+      {
+        "host": "europa-eu.mail.protection.outlook.com",
+        "address": "52.101.68.27",
+        "asn": 8075,
+        "as_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "owner_country": "us"
+      },
+      {
+        "host": "europa-eu.mail.protection.outlook.com",
+        "address": "52.101.73.123",
+        "asn": 8075,
+        "as_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "owner_country": "us"
+      },
+      {
+        "host": "europa-eu.mail.protection.outlook.com",
+        "address": "52.101.91.156",
+        "asn": 8075,
+        "as_name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "owner_country": "us"
+      }
+    ],
+    "mx_owner_countries": [
+      "gb",
+      "us"
+    ],
+    "spf_record": "v=spf1 -all",
+    "failed_lookups": [],
+    "extended": true,
+    "tenant_id": "b24c8b06-522c-46fe-9080-70926f8dddb1",
+    "tenant_region": "EU",
+    "failed_checks": []
+  }
+}

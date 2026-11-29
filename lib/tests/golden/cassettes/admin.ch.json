@@ -1,0 +1,235 @@
+{
+  "domain": "admin.ch",
+  "recorded_at": "2026-09-20T18:25:34+00:00",
+  "invariant": {
+    "provider": "other",
+    "basis": "MX hosts mx01.mail.admin.ch and mx02.mail.admin.ch; RIPE lists 162.23.0.0/16 as SWISSFED, country CH, Bundesamt fuer Informatik und Telekommunikation",
+    "detected": true
+  },
+  "dns": {
+    "admin.ch|MX": [
+      "10 mx02.mail.admin.ch",
+      "10 mx03.mail.admin.ch",
+      "10 mx04.mail.admin.ch",
+      "10 mx01.mail.admin.ch"
+    ],
+    "admin.ch|TXT": [
+      "_rgmb7eova4941nqd60j9d2zdsuue63q",
+      "_uvhi0qkrmwktryo9hkg2c2bbh3gfa21",
+      "MS=ms59193443",
+      "_28981jqjf8pnbch6v4wrkytlcci0jvi",
+      "_zt4mdovcte6kj5ssmilx9x9e3i89kqr",
+      "v=spf1 redirect=_spfgroupa.admin.ch",
+      "_2aore505tvl4qd3i45l310tv3wmvrg7",
+      "_0wpdpijg5bbub9zhlht8djf2ethnco1",
+      "_65erz9lm8cl0pacz2m9razkatpgx4sd",
+      "_hwfna9hrcznsybiwopj2i2qr1pc5jlj",
+      "_zsvori4jovo2pe6dbx4ijnjd6yz2y7u",
+      "_vc74poetatfa92cr8h9fsjc8mdz8ki1",
+      "_5xotmzeoswb8lu9elt11bu77p563p6x",
+      "cisco-ci-domain verification=27ef6be0682bd1449e9a754a29ee4531b654161aa2067287c0c83384fcbe752c",
+      "_ioxoawihgu1476l7qxr131ui18084gd",
+      "_totniemue00wcqp1q1umplpn008we42",
+      "_o27bpt6ymnp6bw6q4zvpneg8saguknx"
+    ],
+    "selector1._domainkey.admin.ch|CNAME": [
+      "selector1-default._domainkey.admin.ch"
+    ],
+    "_autodiscover._tcp.admin.ch|SRV": [
+      "outlook.admin.ch"
+    ],
+    "mx01.mail.admin.ch|A": [
+      "162.23.22.160"
+    ],
+    "mx03.mail.admin.ch|A": [
+      "162.23.22.170"
+    ],
+    "autodiscover.admin.ch|CNAME": [],
+    "_spfgroupa.admin.ch|TXT": [
+      "v=spf1 include:_netblocks1.admin.ch include:_netblocks2.admin.ch include:_netblocks3.admin.ch include:_netblocks4.admin.ch include:spf2.privasphere.com include:spf.weaver.ch -all"
+    ],
+    "selector2._domainkey.admin.ch|CNAME": [
+      "selector2-default._domainkey.admin.ch"
+    ],
+    "mx04.mail.admin.ch|A": [
+      "162.23.23.170"
+    ],
+    "google2048._domainkey.admin.ch|CNAME": [],
+    "mx02.mail.admin.ch|A": [
+      "162.23.23.160"
+    ],
+    "google._domainkey.admin.ch|TXT": [],
+    "_netblocks2.admin.ch|TXT": [
+      "v=spf1 ~all"
+    ],
+    "google._domainkey.admin.ch|CNAME": [],
+    "_netblocks4.admin.ch|TXT": [
+      "v=spf1 ip4:162.23.22.128/25 ip4:162.23.23.128/25 ip4:162.23.22.201 ip4:162.23.24.16/26 ip4:162.23.128.43 ip4:162.23.128.65 ~all"
+    ],
+    "_netblocks3.admin.ch|TXT": [
+      "v=spf1 ~all"
+    ],
+    "_netblocks1.admin.ch|TXT": [
+      "v=spf1 ~all"
+    ],
+    "160.22.23.162.origin.asn.cymru.com|TXT": [
+      "33845 | 162.23.16.0/20 | CH | ripencc | 1992-07-10"
+    ],
+    "160.23.23.162.origin.asn.cymru.com|TXT": [
+      "33845 | 162.23.16.0/20 | CH | ripencc | 1992-07-10"
+    ],
+    "170.22.23.162.origin.asn.cymru.com|TXT": [
+      "33845 | 162.23.16.0/20 | CH | ripencc | 1992-07-10"
+    ],
+    "170.23.23.162.origin.asn.cymru.com|TXT": [
+      "33845 | 162.23.16.0/20 | CH | ripencc | 1992-07-10"
+    ],
+    "AS33845.asn.cymru.com|TXT": [
+      "33845 | CH | ripencc | 2004-08-16 | SWISSGOV - SWISSGOV, CH"
+    ]
+  },
+  "http": {
+    "tenant": {
+      "status": 200,
+      "json": {
+        "token_endpoint": "https://login.microsoftonline.com/6ae27add-8276-4a38-88c1-3a9c1f973767/oauth2/v2.0/token",
+        "token_endpoint_auth_methods_supported": [
+          "client_secret_post",
+          "private_key_jwt",
+          "client_secret_basic",
+          "self_signed_tls_client_auth"
+        ],
+        "jwks_uri": "https://login.microsoftonline.com/6ae27add-8276-4a38-88c1-3a9c1f973767/discovery/v2.0/keys",
+        "response_modes_supported": [
+          "query",
+          "fragment",
+          "form_post"
+        ],
+        "subject_types_supported": [
+          "pairwise"
+        ],
+        "id_token_signing_alg_values_supported": [
+          "RS256"
+        ],
+        "response_types_supported": [
+          "code",
+          "id_token",
+          "code id_token",
+          "id_token token"
+        ],
+        "scopes_supported": [
+          "openid",
+          "profile",
+          "email",
+          "offline_access"
+        ],
+        "issuer": "https://login.microsoftonline.com/6ae27add-8276-4a38-88c1-3a9c1f973767/v2.0",
+        "request_uri_parameter_supported": false,
+        "userinfo_endpoint": "https://graph.microsoft.com/oidc/userinfo",
+        "authorization_endpoint": "https://login.microsoftonline.com/6ae27add-8276-4a38-88c1-3a9c1f973767/oauth2/v2.0/authorize",
+        "device_authorization_endpoint": "https://login.microsoftonline.com/6ae27add-8276-4a38-88c1-3a9c1f973767/oauth2/v2.0/devicecode",
+        "http_logout_supported": true,
+        "frontchannel_logout_supported": true,
+        "end_session_endpoint": "https://login.microsoftonline.com/6ae27add-8276-4a38-88c1-3a9c1f973767/oauth2/v2.0/logout",
+        "claims_supported": [
+          "sub",
+          "iss",
+          "cloud_instance_name",
+          "cloud_instance_host_name",
+          "cloud_graph_host_name",
+          "msgraph_host",
+          "aud",
+          "exp",
+          "iat",
+          "auth_time",
+          "acr",
+          "nonce",
+          "preferred_username",
+          "name",
+          "tid",
+          "ver",
+          "at_hash",
+          "c_hash",
+          "email"
+        ],
+        "kerberos_endpoint": "https://login.microsoftonline.com/6ae27add-8276-4a38-88c1-3a9c1f973767/kerberos",
+        "mtls_endpoint_aliases": {
+          "token_endpoint": "https://mtlsauth.microsoft.com/6ae27add-8276-4a38-88c1-3a9c1f973767/oauth2/v2.0/token"
+        },
+        "tls_client_certificate_bound_access_tokens": true,
+        "tenant_region_scope": "EU",
+        "cloud_instance_name": "microsoftonline.com",
+        "cloud_graph_host_name": "graph.windows.net",
+        "msgraph_host": "graph.microsoft.com",
+        "rbac_url": "https://pas.windows.net"
+      }
+    }
+  },
+  "expected": {
+    "domain": "admin.ch",
+    "provider": "other",
+    "hq_country": null,
+    "score": 0.8,
+    "rule": "other_mx",
+    "possible_providers": [],
+    "evidence": [],
+    "mx_records": [
+      {
+        "preference": 10,
+        "host": "mx01.mail.admin.ch"
+      },
+      {
+        "preference": 10,
+        "host": "mx02.mail.admin.ch"
+      },
+      {
+        "preference": 10,
+        "host": "mx03.mail.admin.ch"
+      },
+      {
+        "preference": 10,
+        "host": "mx04.mail.admin.ch"
+      }
+    ],
+    "null_mx": false,
+    "mx_networks": [
+      {
+        "host": "mx01.mail.admin.ch",
+        "address": "162.23.22.160",
+        "asn": 33845,
+        "as_name": "SWISSGOV - SWISSGOV, CH",
+        "owner_country": "ch"
+      },
+      {
+        "host": "mx02.mail.admin.ch",
+        "address": "162.23.23.160",
+        "asn": 33845,
+        "as_name": "SWISSGOV - SWISSGOV, CH",
+        "owner_country": "ch"
+      },
+      {
+        "host": "mx03.mail.admin.ch",
+        "address": "162.23.22.170",
+        "asn": 33845,
+        "as_name": "SWISSGOV - SWISSGOV, CH",
+        "owner_country": "ch"
+      },
+      {
+        "host": "mx04.mail.admin.ch",
+        "address": "162.23.23.170",
+        "asn": 33845,
+        "as_name": "SWISSGOV - SWISSGOV, CH",
+        "owner_country": "ch"
+      }
+    ],
+    "mx_owner_countries": [
+      "ch"
+    ],
+    "spf_record": "v=spf1 redirect=_spfgroupa.admin.ch",
+    "failed_lookups": [],
+    "extended": true,
+    "tenant_id": "6ae27add-8276-4a38-88c1-3a9c1f973767",
+    "tenant_region": "EU",
+    "failed_checks": []
+  }
+}

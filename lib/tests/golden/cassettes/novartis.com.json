@@ -1,0 +1,257 @@
+{
+  "domain": "novartis.com",
+  "recorded_at": "2026-09-20T18:25:53+00:00",
+  "invariant": {
+    "provider": "ms365",
+    "basis": "the MX hosts are the Proofpoint gateway (pphosted.com) and the SPF record is a Proofpoint macro; the autodiscover CNAME points to a51280.d.outlook.com, which resolves to pod51280.tm-3.office.com at 52.98.166.194 (Microsoft), so the mailboxes are in Exchange Online",
+    "detected": true
+  },
+  "dns": {
+    "novartis.com|MX": [
+      "10 mx07-0019ad02.pphosted.com",
+      "10 mx08-0019ad02.pphosted.com",
+      "20 mxa-0019ad02.gslb.pphosted.com",
+      "20 mxb-0019ad02.gslb.pphosted.com"
+    ],
+    "selector1._domainkey.novartis.com|CNAME": [],
+    "selector2._domainkey.novartis.com|CNAME": [],
+    "google._domainkey.novartis.com|TXT": [],
+    "autodiscover.novartis.com|CNAME": [
+      "a51280.d.outlook.com"
+    ],
+    "google._domainkey.novartis.com|CNAME": [],
+    "_autodiscover._tcp.novartis.com|SRV": [],
+    "novartis.com|TXT": [
+      "QuoVadis=3f80c470-035d-4421-8144-94f57d4eefbb",
+      "vbs6dgl85dsq34klr315thd8ms35z0qc",
+      "v=spf1 include:%{ir}.%{v}.%{d}.spf.has.pphosted.com -all",
+      "adobe-idp-site-verification=f09d0a7c68eaa27f40d8acbb166f47eb301eca1532d6dd83f8e13c13b9b0caf1",
+      "_globalsign-domain-verification=oGeffBI90Ru5n2JfjiKykI3BXOvtJXt1bh7l09LKFF",
+      "facebook-domain-verification=pc98l58khloctdh64kmn261qk3dmis",
+      "QuoVadis=9e855dac-c26f-45f9-8bd6-a4b392189882",
+      "access-domain-verification=073ca45847f9f2d07cdb8585ed508c2d21e32d41aae419ec5efd9acb145d0e19",
+      "pardot485811=c68cb6cf7b1e43f32498bc9df49b79011d5c7c8cdc2e3b38e50e15b02e9f6d78",
+      "onetrust-domain-verification=842af871a50f4585978293f9dc3bbd42",
+      "_g6co2cwvrq7x8kfi0zfqiena5ru7ue0",
+      "appspace-domain-verification=9e91e99d16ef0622565e241d721ed33fc485c1d6ca9c42c12ac1766ccad1a9e7",
+      "docusign=194943a8-e802-4448-aaae-3a345394499a",
+      "vmware-cloud-verification-36625066-c043-4a5b-a4a8-856c0e54a27b",
+      "onetrust-domain-verification=28252bd6f338496b8a10613cfe083504",
+      "_i497s98v8finh3f7wxd7qldx1aesw7z",
+      "cisco-ci-domain-verification=1122dfdcf6bfe04f26aaf1b291ae331f1021c0a3feb3184d97816c98fe349d1",
+      "have-i-been-pwned-verification=c38cef2c7c7a669f60845e4f58fca35a",
+      "dtm-domain-verification=GdYbfn4pggRlw7F5snfsMON57wuRyC3iErb0ZhEQccE",
+      "docusign=3ef6579d-4ced-4306-a812-a1413d3f67d9",
+      "8gIsxbea3/jTooWjVqLOLXM5+5rvApkxSEISqdEEuKY=",
+      "279451955-11367745",
+      "fastly-domain-delegation-00443692-20250701",
+      "_globalsign-domain-verification=7sds8V_yxJs85tGBzTrGJBW_-FnpvcQ_6INfh5MCna",
+      "ZOOM_verify_5AucS6KPRupfywvf88T4aK",
+      "apple-domain-verification=lqonsZJCcAkeO2mS",
+      "atlassian-domain-verification=MnOwkyw3NNVCN1L32yThCwwUgdqFY99N3WfBeAI31gLU3vXUdF9Wato+HGl2ldZT",
+      "onetrust-domain-verification=0b901f0014a040708b49b16914df7134",
+      "z6fgrnvy3sg0c6wjxp4wyb87bgrtdgby",
+      "_ln0eh2qt5srdzjk3dfn13p3fhwab85a",
+      "apple-domain-verification=uGJ0OI5KiDeDqvMT",
+      "88706dfb-9d85-4644-ae41-e8a53f1a876d",
+      "QhqPHQtYdUtgwWgtonawhYakLJsC/EqdW6oauZTwFHnWAKvTscecXx1Sv6IAXTBq59o37V02RDXMoSriEV7rAA==",
+      "airtable-verification=489bc4601602c4b2a8c1a91be5b687ca",
+      "axway-amplify=11d82558-32d0-4eba-a846-7d1733b618cb",
+      "globalsign-domain-verification=4C470571A4A782E2BA58C4C2DFEDB3C4",
+      "_xn8vzr6omxk29hdwqy1m851z9qg3kq6",
+      "jamf-site-verification=crUmt1MmYFxZCJ7o6cuDlQ",
+      "onetrust-domain-verification=2e3b5ffeacd44383a8180e143cba49cd",
+      "apple-domain-verification=Lcjdm0bVppsA4FZH",
+      "23s5299jxg3nrl9h18pc6bh2k5wtv4qk",
+      "miro-verification=10f5415a768c409b5e43709e64916a0dea0865ce",
+      "onetrust-domain-verification=526099c0e61b4db49dab0cb7095d1036",
+      "12FF1301-8BB9-43E9-8A60-CF946F0A6D05",
+      "apple-domain-verification=Tcxxu1DVxK7V75Kv",
+      "apple-domain-verification=iOpWwrLfbCchmObH",
+      "gamma-domain-verification-3vpkr0=J6c768kAKLncJmXp8bdl93oIL",
+      "docusign=9fd1a68f-3826-4ba7-bfea-813ab6802736",
+      "google-site-verification=Ml04WfS7Ss3mQoi-HOUTHQazFh1Fl28fYjOLLtaJSLc",
+      "www.geneious.com:domain-verification=OeZHaCraKtGLnlyfEYyPpg",
+      "apple-domain-verification=lvCE4VJDdpz8mYxI",
+      "onetrust-domain-verification=6d0f15549707444a8eecb51ccdbb1256",
+      "elevenlabs=V0MiBU3YoluvsmClsKn5SddBUDOqje5O8ee0vXjLbVE",
+      "axway-amplify=b70e3989-b15d-4a0b-8df7-74df56c805bd",
+      "_xgiay8hwb97640f11gtxl2wl8wtpa1o"
+    ],
+    "mx07-0019ad02.pphosted.com|A": [
+      "91.207.212.232"
+    ],
+    "mx08-0019ad02.pphosted.com|A": [
+      "185.132.182.223"
+    ],
+    "google2048._domainkey.novartis.com|CNAME": [],
+    "mxa-0019ad02.gslb.pphosted.com|A": [
+      "91.207.212.232"
+    ],
+    "mxb-0019ad02.gslb.pphosted.com|A": [
+      "185.132.182.223"
+    ],
+    "232.212.207.91.origin.asn.cymru.com|TXT": [
+      "52129 | 91.207.212.0/23 | US | ripencc | 2008-11-11"
+    ],
+    "223.182.132.185.origin.asn.cymru.com|TXT": [
+      "52129 | 185.132.180.0/22 | GB | ripencc | 2015-12-23",
+      "52129 | 185.132.182.0/24 | GB | ripencc | 2015-12-23"
+    ],
+    "AS52129.asn.cymru.com|TXT": [
+      "52129 | US | ripencc | 2011-01-05 | PROOFPOINT-ASN-EU - Proofpoint, Inc., US"
+    ]
+  },
+  "http": {
+    "tenant": {
+      "status": 200,
+      "json": {
+        "token_endpoint": "https://login.microsoftonline.com/f35a6974-607f-47d4-82d7-ff31d7dc53a5/oauth2/v2.0/token",
+        "token_endpoint_auth_methods_supported": [
+          "client_secret_post",
+          "private_key_jwt",
+          "client_secret_basic",
+          "self_signed_tls_client_auth"
+        ],
+        "jwks_uri": "https://login.microsoftonline.com/f35a6974-607f-47d4-82d7-ff31d7dc53a5/discovery/v2.0/keys",
+        "response_modes_supported": [
+          "query",
+          "fragment",
+          "form_post"
+        ],
+        "subject_types_supported": [
+          "pairwise"
+        ],
+        "id_token_signing_alg_values_supported": [
+          "RS256"
+        ],
+        "response_types_supported": [
+          "code",
+          "id_token",
+          "code id_token",
+          "id_token token"
+        ],
+        "scopes_supported": [
+          "openid",
+          "profile",
+          "email",
+          "offline_access"
+        ],
+        "issuer": "https://login.microsoftonline.com/f35a6974-607f-47d4-82d7-ff31d7dc53a5/v2.0",
+        "request_uri_parameter_supported": false,
+        "userinfo_endpoint": "https://graph.microsoft.com/oidc/userinfo",
+        "authorization_endpoint": "https://login.microsoftonline.com/f35a6974-607f-47d4-82d7-ff31d7dc53a5/oauth2/v2.0/authorize",
+        "device_authorization_endpoint": "https://login.microsoftonline.com/f35a6974-607f-47d4-82d7-ff31d7dc53a5/oauth2/v2.0/devicecode",
+        "http_logout_supported": true,
+        "frontchannel_logout_supported": true,
+        "end_session_endpoint": "https://login.microsoftonline.com/f35a6974-607f-47d4-82d7-ff31d7dc53a5/oauth2/v2.0/logout",
+        "claims_supported": [
+          "sub",
+          "iss",
+          "cloud_instance_name",
+          "cloud_instance_host_name",
+          "cloud_graph_host_name",
+          "msgraph_host",
+          "aud",
+          "exp",
+          "iat",
+          "auth_time",
+          "acr",
+          "nonce",
+          "preferred_username",
+          "name",
+          "tid",
+          "ver",
+          "at_hash",
+          "c_hash",
+          "email"
+        ],
+        "kerberos_endpoint": "https://login.microsoftonline.com/f35a6974-607f-47d4-82d7-ff31d7dc53a5/kerberos",
+        "mtls_endpoint_aliases": {
+          "token_endpoint": "https://mtlsauth.microsoft.com/f35a6974-607f-47d4-82d7-ff31d7dc53a5/oauth2/v2.0/token"
+        },
+        "tls_client_certificate_bound_access_tokens": true,
+        "tenant_region_scope": "EU",
+        "cloud_instance_name": "microsoftonline.com",
+        "cloud_graph_host_name": "graph.windows.net",
+        "msgraph_host": "graph.microsoft.com",
+        "rbac_url": "https://pas.windows.net"
+      }
+    }
+  },
+  "expected": {
+    "domain": "novartis.com",
+    "provider": "ms365",
+    "hq_country": "us",
+    "score": 0.42000000000000004,
+    "rule": "autodiscover_only",
+    "possible_providers": [],
+    "evidence": [
+      {
+        "kind": "autodiscover",
+        "provider": "ms365",
+        "detail": "autodiscover CNAME → a51280.d.outlook.com",
+        "value": "a51280.d.outlook.com"
+      }
+    ],
+    "mx_records": [
+      {
+        "preference": 10,
+        "host": "mx07-0019ad02.pphosted.com"
+      },
+      {
+        "preference": 10,
+        "host": "mx08-0019ad02.pphosted.com"
+      },
+      {
+        "preference": 20,
+        "host": "mxa-0019ad02.gslb.pphosted.com"
+      },
+      {
+        "preference": 20,
+        "host": "mxb-0019ad02.gslb.pphosted.com"
+      }
+    ],
+    "null_mx": false,
+    "mx_networks": [
+      {
+        "host": "mx07-0019ad02.pphosted.com",
+        "address": "91.207.212.232",
+        "asn": 52129,
+        "as_name": "PROOFPOINT-ASN-EU - Proofpoint, Inc., US",
+        "owner_country": "us"
+      },
+      {
+        "host": "mx08-0019ad02.pphosted.com",
+        "address": "185.132.182.223",
+        "asn": 52129,
+        "as_name": "PROOFPOINT-ASN-EU - Proofpoint, Inc., US",
+        "owner_country": "gb"
+      },
+      {
+        "host": "mxa-0019ad02.gslb.pphosted.com",
+        "address": "91.207.212.232",
+        "asn": 52129,
+        "as_name": "PROOFPOINT-ASN-EU - Proofpoint, Inc., US",
+        "owner_country": "us"
+      },
+      {
+        "host": "mxb-0019ad02.gslb.pphosted.com",
+        "address": "185.132.182.223",
+        "asn": 52129,
+        "as_name": "PROOFPOINT-ASN-EU - Proofpoint, Inc., US",
+        "owner_country": "gb"
+      }
+    ],
+    "mx_owner_countries": [
+      "gb",
+      "us"
+    ],
+    "spf_record": "v=spf1 include:%{ir}.%{v}.%{d}.spf.has.pphosted.com -all",
+    "failed_lookups": [],
+    "extended": true,
+    "tenant_id": "f35a6974-607f-47d4-82d7-ff31d7dc53a5",
+    "tenant_region": "EU",
+    "failed_checks": []
+  }
+}

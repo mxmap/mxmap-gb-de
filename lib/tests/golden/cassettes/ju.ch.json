@@ -1,0 +1,83 @@
+{
+  "domain": "ju.ch",
+  "recorded_at": "2026-09-20T18:25:42+00:00",
+  "invariant": {
+    "provider": "other",
+    "basis": "the single MX host mail.jura.ch resolves to 193.246.28.130; RIPE lists it as JURA-NET, Reseau cantonal du Jura, country CH. The domain publishes no SPF record",
+    "detected": true
+  },
+  "dns": {
+    "ju.ch|MX": [
+      "10 mail.jura.ch"
+    ],
+    "ju.ch|TXT": [
+      "_6bmcx6k9j8jfdrl0qmg8ok18mfm88un"
+    ],
+    "mail.jura.ch|A": [
+      "193.246.28.130"
+    ],
+    "google._domainkey.ju.ch|CNAME": [],
+    "google._domainkey.ju.ch|TXT": [],
+    "130.28.246.193.origin.asn.cymru.com|TXT": [
+      "214163 | 193.246.24.0/21 | CH | ripencc | 1997-05-28"
+    ],
+    "google2048._domainkey.ju.ch|CNAME": [],
+    "selector2._domainkey.ju.ch|CNAME": [],
+    "AS214163.asn.cymru.com|TXT": [
+      "214163 | CH | ripencc | 2024-09-20 | jura-ch - Republique et Canton du Jura, CH"
+    ],
+    "selector1._domainkey.ju.ch|CNAME": [],
+    "autodiscover.ju.ch|CNAME": [],
+    "_autodiscover._tcp.ju.ch|SRV": []
+  },
+  "http": {
+    "tenant": {
+      "status": 400,
+      "json": {
+        "error": "invalid_tenant",
+        "error_description": "AADSTS90002: Tenant 'ju.ch' not found. Check to make sure you have the correct tenant ID and are signing into the correct cloud. Check with your subscription administrator, this may happen if there are no active subscriptions for the tenant. Trace ID: 1df0dbd6-7afa-4ff1-8403-7ebef6193701 Correlation ID: 59328425-82bd-458e-b0a9-2dc703b9eaf6 Timestamp: 2026-09-20 18:25:41Z",
+        "error_codes": [
+          90002
+        ],
+        "timestamp": "2026-09-20 18:25:41Z",
+        "trace_id": "1df0dbd6-7afa-4ff1-8403-7ebef6193701",
+        "correlation_id": "59328425-82bd-458e-b0a9-2dc703b9eaf6",
+        "error_uri": "https://login.microsoftonline.com/error?code=90002"
+      }
+    }
+  },
+  "expected": {
+    "domain": "ju.ch",
+    "provider": "other",
+    "hq_country": null,
+    "score": 0.8,
+    "rule": "other_mx",
+    "possible_providers": [],
+    "evidence": [],
+    "mx_records": [
+      {
+        "preference": 10,
+        "host": "mail.jura.ch"
+      }
+    ],
+    "null_mx": false,
+    "mx_networks": [
+      {
+        "host": "mail.jura.ch",
+        "address": "193.246.28.130",
+        "asn": 214163,
+        "as_name": "jura-ch - Republique et Canton du Jura, CH",
+        "owner_country": "ch"
+      }
+    ],
+    "mx_owner_countries": [
+      "ch"
+    ],
+    "spf_record": "",
+    "failed_lookups": [],
+    "extended": true,
+    "tenant_id": null,
+    "tenant_region": null,
+    "failed_checks": []
+  }
+}

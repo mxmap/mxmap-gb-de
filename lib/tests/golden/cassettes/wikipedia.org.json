@@ -1,0 +1,103 @@
+{
+  "domain": "wikipedia.org",
+  "recorded_at": "2026-09-20T18:25:58+00:00",
+  "invariant": {
+    "provider": "other",
+    "basis": "the MX hosts mx-in1001.wikimedia.org and mx-in2001.wikimedia.org resolve into 208.80.155.0; ARIN lists the range as WIKIMEDIA, Wikimedia Foundation Inc., country US, which is not the ch target",
+    "detected": true
+  },
+  "dns": {
+    "wikipedia.org|MX": [
+      "10 mx-in2001.wikimedia.org",
+      "10 mx-in1001.wikimedia.org"
+    ],
+    "_autodiscover._tcp.wikipedia.org|SRV": [],
+    "mx-in1001.wikimedia.org|A": [
+      "208.80.155.102"
+    ],
+    "mx-in2001.wikimedia.org|A": [
+      "208.80.153.75"
+    ],
+    "autodiscover.wikipedia.org|CNAME": [],
+    "google._domainkey.wikipedia.org|TXT": [],
+    "selector1._domainkey.wikipedia.org|CNAME": [],
+    "google._domainkey.wikipedia.org|CNAME": [],
+    "wikipedia.org|TXT": [
+      "google-site-verification=AMHkgs-4ViEvIJf5znZle-BSE2EPNFqM1nDJGRyn2qk",
+      "yandex-verification: 35c08d23099dc863",
+      "v=spf1 include:_cidrs.wikimedia.org ~all"
+    ],
+    "selector2._domainkey.wikipedia.org|CNAME": [],
+    "75.153.80.208.origin.asn.cymru.com|TXT": [
+      "14907 | 208.80.152.0/23 | US | arin | 2007-07-23"
+    ],
+    "google2048._domainkey.wikipedia.org|CNAME": [],
+    "102.155.80.208.origin.asn.cymru.com|TXT": [
+      "14907 | 208.80.154.0/23 | US | arin | 2007-07-23"
+    ],
+    "AS14907.asn.cymru.com|TXT": [
+      "14907 | US | arin | 2006-09-27 | WIKIMEDIA - Wikimedia Foundation Inc., US"
+    ]
+  },
+  "http": {
+    "tenant": {
+      "status": 400,
+      "json": {
+        "error": "invalid_tenant",
+        "error_description": "AADSTS90002: Tenant 'wikipedia.org' not found. Check to make sure you have the correct tenant ID and are signing into the correct cloud. Check with your subscription administrator, this may happen if there are no active subscriptions for the tenant. Trace ID: f1cb6c6c-d2b8-4cdf-95b7-5d7894fdd500 Correlation ID: 20f31665-81df-4c82-bd18-034bfa9307ee Timestamp: 2026-09-20 18:25:57Z",
+        "error_codes": [
+          90002
+        ],
+        "timestamp": "2026-09-20 18:25:57Z",
+        "trace_id": "f1cb6c6c-d2b8-4cdf-95b7-5d7894fdd500",
+        "correlation_id": "20f31665-81df-4c82-bd18-034bfa9307ee",
+        "error_uri": "https://login.microsoftonline.com/error?code=90002"
+      }
+    }
+  },
+  "expected": {
+    "domain": "wikipedia.org",
+    "provider": "other",
+    "hq_country": null,
+    "score": 0.8,
+    "rule": "other_mx",
+    "possible_providers": [],
+    "evidence": [],
+    "mx_records": [
+      {
+        "preference": 10,
+        "host": "mx-in1001.wikimedia.org"
+      },
+      {
+        "preference": 10,
+        "host": "mx-in2001.wikimedia.org"
+      }
+    ],
+    "null_mx": false,
+    "mx_networks": [
+      {
+        "host": "mx-in1001.wikimedia.org",
+        "address": "208.80.155.102",
+        "asn": 14907,
+        "as_name": "WIKIMEDIA - Wikimedia Foundation Inc., US",
+        "owner_country": "us"
+      },
+      {
+        "host": "mx-in2001.wikimedia.org",
+        "address": "208.80.153.75",
+        "asn": 14907,
+        "as_name": "WIKIMEDIA - Wikimedia Foundation Inc., US",
+        "owner_country": "us"
+      }
+    ],
+    "mx_owner_countries": [
+      "us"
+    ],
+    "spf_record": "v=spf1 include:_cidrs.wikimedia.org ~all",
+    "failed_lookups": [],
+    "extended": true,
+    "tenant_id": null,
+    "tenant_region": null,
+    "failed_checks": []
+  }
+}

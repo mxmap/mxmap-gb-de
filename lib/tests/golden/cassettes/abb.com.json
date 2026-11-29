@@ -1,0 +1,249 @@
+{
+  "domain": "abb.com",
+  "recorded_at": "2026-09-20T18:25:27+00:00",
+  "invariant": {
+    "provider": "ms365",
+    "basis": "the MX hosts are the Proofpoint gateway (pphosted.com, 66.159.232.137 registered to Proofpoint); the selector1 DKIM CNAME points to onmicrosoft.com, so the mailboxes are in Exchange Online",
+    "detected": true
+  },
+  "dns": {
+    "abb.com|MX": [
+      "10 mxa-00661e01.gslb.pphosted.com",
+      "10 mxb-00661e01.gslb.pphosted.com"
+    ],
+    "autodiscover.abb.com|CNAME": [
+      "autodiscover.outlook.com"
+    ],
+    "selector1._domainkey.abb.com|CNAME": [
+      "selector1-abb-com._domainkey.abb.onmicrosoft.com"
+    ],
+    "google._domainkey.abb.com|CNAME": [],
+    "abb.com|TXT": [
+      "pardot1130743=5b48f3310281098dcc4f636a1d1710097d63431154ce5783b132bc0354355180",
+      "atlassian-domain-verification=9BeLMpkPi2pxn3y/E6RpnC2VLhdhdC4fp1yi2mnVpdcKEND/xvfZcSKQzRB77cUX",
+      "ms-domain-verification=5a43bf3c-7805-4af4-b25f-38f6d6405815",
+      "fastly-domain-delegation-bkCcQWsZt5eCevQn-717055-2023-11-23",
+      "pardot961062=23a99cb27b80af664f50e266555e0ea4b6bc549517ae5d7d4751100097ad0d29",
+      "pardot475412=d76a56416e419371bddc5904b4643d9e6d04ac82105e41f0d6b77ad733113f3f",
+      "sending_domain786743=373e2d4124c8d62b99883a16a7fc814fec1540dff30175119347177f1bc88da1",
+      "sending_domain1077063=3d5c3055ee4bf94f2c94dc8e2cc42628490796b9f3f8fc4277b523ee3346dc8e",
+      "sending_domain931152=6e89a601ba96eeba3691024019c6ad9259b7dd1e3a9f5d6529705a36a01db5db",
+      "google-site-verification=dWyR2UStLo390rlyFHsR8UyOqjVP9o7ektRs3eZw-Os",
+      "atlassian-sending-domain-verification=16e342a4-f908-4476-818b-66627d0b3a05",
+      "hpe-greenlake-domain-verification=695a6d496a364739733278376f71554268446f4a42453066694862514f455672",
+      "sending_domain838331=b89cfb745393732b7e5eca5c1edf9859815f41b0c15f49b8052b9ebdbd5eea9d",
+      "_ava8c7t9pyyotyw7i63jqp8nycrarud",
+      "pardot984552=a93666cdc7391a953f34f2b5b2aae6d3e13dbbee51d1c3246672df6df7375b0e",
+      "sending_domain838321=ae714875a08a6190768948711929b604e891eeeece7b523555fce57e7e5e2bc1",
+      "sending_domain921963=e31cbd08ff62c0d7bad8a0910f4d7054054f7f43f41a793dcec3ae9f4724f58b",
+      "amazonses:y79G+4Ei8w63xO8nOasceQwTerxyYJry5zvpES4M8/c=",
+      "pardot1118563=fecf92defcf6a548668f7f3398a8865218a3ffd4f88aef7c300027ae126d17f3",
+      "sending_domain835222=16faa59c5f40dfd68c558edfdd632d99b99dcbc49d7516cd6637d785ceb6c4d0",
+      "sending_domain1071603=90cb5921b170c02842019ec4b0156da26e9c239df9a1b1120dc72ea38d42ef2a",
+      "v=spf1 include:spf.abb.com include:aspmx.pardot.com include:_spf.anpdm.com include:spf.mandrillapp.com ip4:212.108.233.70 ip4:203.19.232.232 ip4:92.52.113.146 ip4:92.52.113.148 ip4:80.80.228.50 ip4:168.138.226.49 ip4:5.61.115.80/29 ~all",
+      "sending_domain786753=1e84a2511ba9f73024a2838786c6c0755adf99de885e4fb4dd17189a442e2c59",
+      "pardot1130723=598acb7deb8f74f6809eb5f6a3657034e25a2d41f982ff62a1d11f2bfd53dd6d",
+      "sending_domain961032=8064e9a8f8ac62367deb4d2c78b30662e1e01a87c76253c255a8b5211eac2ebd ",
+      "sending_domain1076643=d623fa81dfa5450d8b47983b61b197eda0674bf322bd7a0b7f0f284f06182041",
+      "pardot1114262=f904b9b20e7acc00a686d5fc75e412a15aa48b79fdb4d4c6621d5d72c1166a5a",
+      "sending_domain931162=14416eaf670eb07820dc5adbf344195fdd43018cf1c39bf2cf7537f2037574ad",
+      "U2FsdGVkX1+0ZnBAvpbzpOIzYyud6tpMwhEOZyKr2q8kNA8spK/s5tcrQhRhYNAM",
+      "poppulo-domain-verification=f86462fa-9909-45d4-95d8-9ec7be68ddd7",
+      "ms-domain-verification=fb3d61a0-16d4-4ec5-8807-fb306d7e1991",
+      "pardot501021=80998f32c2737fa074d94d963776bbf3bdfbdda91bb3fff04c76d0ff743f3e91",
+      "sending_domain1077053=cd36ca3df45b8770ea2e4d8eef37d56dd5573c067bf93caa18fedc88fa750cb5",
+      "pardot1130723=9b959028b0f3c13c1938408372f5d2a3acd8a68698915c1dbf953d3f1ee4e838",
+      "pardot961052=5978f65e48a9bd10687691a54c523c984e175447a310e6d159650739c4ab460c",
+      "sending_domain1130703=a5372b5adecde07e76b25c73d1ce97b2d9bab4a905b748c0d1e352f155f7581f",
+      "pardot980752=a25738e395ededdf8b2c574a023f82f48aa0746ab6ff20de592e03e2ae310e5a",
+      "atlassian-domain-verification=VT/aWGzG5IQsBlaNV8yug74d/c0NANQWYlysYIVrrmZ9P9Gw4ZYq2JJbleltZqWI",
+      "MS=ms29062192",
+      "2nt7z472nfp50rpdbx9wrry5shw40scc",
+      "MS=ms27736631",
+      "facebook-domain-verification=388r2c9pku097iakd8mrb8ukw90smm",
+      "sending_domain786763=cc3c3f2dfc093e5f50044ae19a070fddb674a7dbcf28bb65b9a6f62d670115bd",
+      "sending_domain838341=6bfaa2b91e14ee825a124e9c1963b0f56bb6e5e678ea7dfcbbea21bbf4eae500",
+      "pardot961042=18555ac1d7a2e26ef875dc5a466144fdcb680acbafc8f2cb25b57afe434f8774",
+      "sending_domain1130743=c9de197ee069bab8880688b2e02f92fc30d7e73db357735c0cf23994f57a4d75",
+      "pardot961032=b0a0f26b4b55d9d56da6c2f079a09e8a6ea8618cae02d6e3ad2bfecc20ba8928",
+      "sending_domain1118563=0d2c1e3c35c58a163f40e810f539ed5f98b4d6d5a4cab9ea0a226c7ed8f757ef",
+      "pardot1130703=b712e6f7ae4817c324b1fd936d81799c721eb94cfffadaadeda9f936bcc85b7a",
+      "sending_domain771432=9c4e556cb963839664e4eb729e087c54db8496678959be258b24fec8a17192f1",
+      "pardot984562=ed1ac433cc4f4bc3d5b5ac1543468232775c4cbeb9ff7c06ef0721f7c4fc6207",
+      "sending_domain931142=9b63b20e5ab6052a806e53364e692a1284fb8095e7c94b5da2df433fa2e96134",
+      "pardot984572=21dc8460683095f2f1b9133bfcf8cb6dcb88b2af38982a71318c0eaf487438a9",
+      "sending_domain1130723=b3477aa5f850999bafc324957a3427cc3e8c433f738eef509f26f9faebeccfe9"
+    ],
+    "selector2._domainkey.abb.com|CNAME": [
+      "selector2-abb-com._domainkey.abb.onmicrosoft.com"
+    ],
+    "google._domainkey.abb.com|TXT": [],
+    "google2048._domainkey.abb.com|CNAME": [],
+    "spf.abb.com|TXT": [
+      "v=spf1 include:spf.protection.outlook.com a:spf.abb.com include:mktomail.com ip4:185.38.121.20/30 ip6:2a04:6fb0:121::21/126 ip4:194.187.25.111 ip4:151.252.13.148 ip4:202.50.183.16 ip4:138.225.1.76 ip4:129.35.204.68 ip4:138.226.65.234 ip4:192.125.0.36 ip4:202.50.183.15 ip4:129.35.204.69 ip4:192.125.0.34 ip4:210.24.147.23 ip4:202.50.181.10 ip4:210.24.147.28 ip4:192.125.0.35 ip4:138.225.1.73 ip4:202.50.181.8 ip4:138.225.1.77 ip4:210.24.147.27 ip4:138.225.1.74 ip4:138.226.65.230 ip4:129.35.204.93 ip4:138.226.65.229 ip4:202.50.181.9 ~all"
+    ],
+    "mxa-00661e01.gslb.pphosted.com|A": [
+      "66.159.232.137"
+    ],
+    "mxb-00661e01.gslb.pphosted.com|A": [
+      "143.55.150.29"
+    ],
+    "137.232.159.66.origin.asn.cymru.com|TXT": [
+      "52129 | 66.159.232.0/24 | US | arin | 2020-06-23"
+    ],
+    "29.150.55.143.origin.asn.cymru.com|TXT": [
+      "52129 | 143.55.150.0/24 | US | ripencc | 1990-08-28"
+    ],
+    "AS52129.asn.cymru.com|TXT": [
+      "52129 | US | ripencc | 2011-01-05 | PROOFPOINT-ASN-EU - Proofpoint, Inc., US"
+    ],
+    "_autodiscover._tcp.abb.com|SRV": []
+  },
+  "http": {
+    "tenant": {
+      "status": 200,
+      "json": {
+        "token_endpoint": "https://login.microsoftonline.com/372ee9e0-9ce0-4033-a64a-c07073a91ecd/oauth2/v2.0/token",
+        "token_endpoint_auth_methods_supported": [
+          "client_secret_post",
+          "private_key_jwt",
+          "client_secret_basic",
+          "self_signed_tls_client_auth"
+        ],
+        "jwks_uri": "https://login.microsoftonline.com/372ee9e0-9ce0-4033-a64a-c07073a91ecd/discovery/v2.0/keys",
+        "response_modes_supported": [
+          "query",
+          "fragment",
+          "form_post"
+        ],
+        "subject_types_supported": [
+          "pairwise"
+        ],
+        "id_token_signing_alg_values_supported": [
+          "RS256"
+        ],
+        "response_types_supported": [
+          "code",
+          "id_token",
+          "code id_token",
+          "id_token token"
+        ],
+        "scopes_supported": [
+          "openid",
+          "profile",
+          "email",
+          "offline_access"
+        ],
+        "issuer": "https://login.microsoftonline.com/372ee9e0-9ce0-4033-a64a-c07073a91ecd/v2.0",
+        "request_uri_parameter_supported": false,
+        "userinfo_endpoint": "https://graph.microsoft.com/oidc/userinfo",
+        "authorization_endpoint": "https://login.microsoftonline.com/372ee9e0-9ce0-4033-a64a-c07073a91ecd/oauth2/v2.0/authorize",
+        "device_authorization_endpoint": "https://login.microsoftonline.com/372ee9e0-9ce0-4033-a64a-c07073a91ecd/oauth2/v2.0/devicecode",
+        "http_logout_supported": true,
+        "frontchannel_logout_supported": true,
+        "end_session_endpoint": "https://login.microsoftonline.com/372ee9e0-9ce0-4033-a64a-c07073a91ecd/oauth2/v2.0/logout",
+        "claims_supported": [
+          "sub",
+          "iss",
+          "cloud_instance_name",
+          "cloud_instance_host_name",
+          "cloud_graph_host_name",
+          "msgraph_host",
+          "aud",
+          "exp",
+          "iat",
+          "auth_time",
+          "acr",
+          "nonce",
+          "preferred_username",
+          "name",
+          "tid",
+          "ver",
+          "at_hash",
+          "c_hash",
+          "email"
+        ],
+        "kerberos_endpoint": "https://login.microsoftonline.com/372ee9e0-9ce0-4033-a64a-c07073a91ecd/kerberos",
+        "mtls_endpoint_aliases": {
+          "token_endpoint": "https://mtlsauth.microsoft.com/372ee9e0-9ce0-4033-a64a-c07073a91ecd/oauth2/v2.0/token"
+        },
+        "tls_client_certificate_bound_access_tokens": true,
+        "tenant_region_scope": "EU",
+        "cloud_instance_name": "microsoftonline.com",
+        "cloud_graph_host_name": "graph.windows.net",
+        "msgraph_host": "graph.microsoft.com",
+        "rbac_url": "https://pas.windows.net"
+      }
+    }
+  },
+  "expected": {
+    "domain": "abb.com",
+    "provider": "ms365",
+    "hq_country": "us",
+    "score": 0.74,
+    "rule": "spf_other_mx",
+    "possible_providers": [],
+    "evidence": [
+      {
+        "kind": "spf",
+        "provider": "ms365",
+        "detail": "SPF include:spf.abb.com → spf.protection.outlook.com matches ms365",
+        "value": "spf.protection.outlook.com"
+      },
+      {
+        "kind": "dkim",
+        "provider": "ms365",
+        "detail": "DKIM selector1._domainkey.abb.com CNAME → selector1-abb-com._domainkey.abb.onmicrosoft.com",
+        "value": "selector1-abb-com._domainkey.abb.onmicrosoft.com"
+      },
+      {
+        "kind": "dkim",
+        "provider": "ms365",
+        "detail": "DKIM selector2._domainkey.abb.com CNAME → selector2-abb-com._domainkey.abb.onmicrosoft.com",
+        "value": "selector2-abb-com._domainkey.abb.onmicrosoft.com"
+      },
+      {
+        "kind": "autodiscover",
+        "provider": "ms365",
+        "detail": "autodiscover CNAME → autodiscover.outlook.com",
+        "value": "autodiscover.outlook.com"
+      }
+    ],
+    "mx_records": [
+      {
+        "preference": 10,
+        "host": "mxa-00661e01.gslb.pphosted.com"
+      },
+      {
+        "preference": 10,
+        "host": "mxb-00661e01.gslb.pphosted.com"
+      }
+    ],
+    "null_mx": false,
+    "mx_networks": [
+      {
+        "host": "mxa-00661e01.gslb.pphosted.com",
+        "address": "66.159.232.137",
+        "asn": 52129,
+        "as_name": "PROOFPOINT-ASN-EU - Proofpoint, Inc., US",
+        "owner_country": "us"
+      },
+      {
+        "host": "mxb-00661e01.gslb.pphosted.com",
+        "address": "143.55.150.29",
+        "asn": 52129,
+        "as_name": "PROOFPOINT-ASN-EU - Proofpoint, Inc., US",
+        "owner_country": "us"
+      }
+    ],
+    "mx_owner_countries": [
+      "us"
+    ],
+    "spf_record": "v=spf1 include:spf.abb.com include:aspmx.pardot.com include:_spf.anpdm.com include:spf.mandrillapp.com ip4:212.108.233.70 ip4:203.19.232.232 ip4:92.52.113.146 ip4:92.52.113.148 ip4:80.80.228.50 ip4:168.138.226.49 ip4:5.61.115.80/29 ~all",
+    "failed_lookups": [],
+    "extended": true,
+    "tenant_id": "372ee9e0-9ce0-4033-a64a-c07073a91ecd",
+    "tenant_region": "EU",
+    "failed_checks": []
+  }
+}

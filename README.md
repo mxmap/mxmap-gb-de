@@ -1,34 +1,25 @@
-# BA-E-Mail-Sec-UK-DE
 
-## Hinweis
 
-Hinweis: Dieses Projekt basiert auf dem Sourcecode einer Forschungsarbeit, 
-welcher in folgendem Github-Repo öffentlich einsehbar ist:
-https://github.com/mxmap/secassure2026
+## Quick Start Guide
 
-## Kurzdarstellung
+You can use the `mxmap` tool with the following commands:
 
-Im Rahmen einer Bachelorarbeit wurde dieses Messprogramm für die Prüfung von E-Mail-Sicherheitsstandards in DE und UK verwendet und weiterentwickelt.
-Es wurde um weitere Tests (z.B. MTA-STS/TLSRPT) und um detailliertere Ausgaben erweitert.
-Die Entwicklung bzw. die Erweiterung des Messprogramms beschränkt sich dabei größtenteils auf das Unterverzeichnis *src/security_test* 
-Die wichtigsten Änderungen sind im 6. Kapitel der Bacheloarbeit beschrieben.
+### Start an Email Security Scan
 
-Einige Tipps sind unter /docs/ vorzufinden
-
-## Ausführung
-
-### E-Mail-Sicherheitsstandards (im root-Verzeichnis dieses Repos ausführen!)
-```json
-uv run scan <cc> [--verbose]
+```
+uv run scan <cc> [--verbose]            # Run from the project root
 ```
 
-## E-Mail-Provideranalyse (im root-Verzeichnis dieses Repos ausführen!)
-```json
-uv run classify <cc> [--verbose]
+### Provider Classifier
+
+```
+uv run classify <cc> [--verbose]        # Run from the project root
 ```
 
-## Ergebnisse anzeigen lassen (im root-Verzeichnis dieses Repos ausführen!)
-```json
-python3 -m http.server              # from the project root
+### Show Test Results
+
 ```
-Die Ergebnisse lassen sich nun in der Regel unter http://localhost:8000/cards/index.html abrufen
+python3 -m http.server  # Run from the project root
+```
+
+By default, you can view the results at `http://localhost:8000/index.html` (adjust the port number if `http.server` uses a different one).
